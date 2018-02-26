@@ -19,25 +19,6 @@
     /*border-radius: 0 0 5px 5px;*/
 }
 
-.filter-down {
-    margin-top:40px;
-    text-align: right;
-    margin-bottom: 30px;
-}
-
-.filter-submit {
-    background: #21c8ff;
-    color:#fff;
-    border: none;
-    font-size: 10px;
-    font-weight: bold;
-    font-family: AsGramatikaGeoMtavruli1;
-    height: 35px;
-    outline: none;
-    border-radius: 3px;
-    width: 165px;
-}
-
 .filter-title {
     padding:0!important;
     margin-top: 0;
@@ -72,37 +53,6 @@
     padding-bottom:30px !important;
 }
 
-/* fitler inputs css */
-.filter-input-arrow {
-    position: absolute;
-    margin-right: 12px;
-    right:15px;
-    font-size: 8px !important;
-    top:5px;
-    color:#bec6cf;
-}
-
-.filter-input, .filter-input-filled {
-    border-top:none;
-    border-left:none;
-    border-right:none;
-    border-bottom:2px solid #e1e1e1;
-    background: transparent;
-    outline: none;
-    padding: 2px 2px 10px;
-    font-size: 11px;
-    font-family: AsGramatika;
-}
-
-.filter-input:hover {
-    cursor: pointer;
-}
-
-.filters input[type="text"], .filters select {
-    width:100%;
-    margin-bottom:10px;
-}
-
 .white {
     margin-top:10px;
     margin-bottom: 10px;
@@ -121,14 +71,6 @@
     .filter-trash {
         display: block;
         text-align: left;
-    }
-    .filters input[type="text"], .filters select {
-        width:100%;
-        margin-bottom:10px;
-    }
-    .filters input[type="submit"] {
-        width:100%;
-        margin-bottom:10px;
     }
 }
 

@@ -1,0 +1,18 @@
+.filter-down {
+    margin-top:40px;
+    text-align: right;
+    margin-bottom: 30px;
+}
+
+.filter-submit {
+    background: #21c8ff;
+    color:#fff;
+    border: none;
+    font-size: 10px;
+    font-weight: bold;
+    font-family: AsGramatikaGeoMtavruli1;
+    height: 35px;
+    outline: none;
+    border-radius: 3px;
+    width: 165px;
+}

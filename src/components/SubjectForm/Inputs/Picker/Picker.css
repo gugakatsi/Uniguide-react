@@ -1,0 +1,8 @@
+.filter-input-arrow {
+    position: absolute;
+    margin-right: 12px;
+    right:15px;
+    font-size: 8px !important;
+    top:5px;
+    color:#bec6cf;
+}

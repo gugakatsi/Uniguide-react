@@ -1,6 +1,7 @@
 import React, { Component } from 'react';
 import PropTypes from 'prop-types';
 import './TextInput.css';
+import '../shared.css';
 
 class TextInput extends Component {
     render() {

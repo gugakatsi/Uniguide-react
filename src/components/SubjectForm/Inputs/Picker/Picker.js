@@ -1,5 +1,6 @@
 import React, { Component } from 'react';
 import './Picker.css';
+import '../shared.css';
 import PropTypes from 'prop-types';
 
 class Picker extends Component {

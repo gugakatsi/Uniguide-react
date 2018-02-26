@@ -1,9 +1,10 @@
 import React, { Component } from 'react';
 import PropTypes from 'prop-types';
 import './SubjectForm.css';
-import DisabledPicker from "./DisabledPicker/DisabledPicker";
-import Picker from "./Picker/Picker";
-import TextInput from "./TextInput/TextInput";
+import DisabledPicker from "./Inputs/DisabledPicker/DisabledPicker";
+import Picker from "./Inputs/Picker/Picker";
+import TextInput from "./Inputs/TextInput/TextInput";
+import SubmitButton from "./SubmitButton";
 
 class SubjectForm extends Component {
     render() {
@@ -60,12 +61,7 @@ class SubjectForm extends Component {
                             <TextInput placeholder={"გადასახადი"}/>
                         </div>
                     </div>
-                    {/* TODO */}
-                    <div className="row filters clearfix white border-filter-bottom">
-                        <div className="col-md-offset-6 col-md-5 col-xs-12 col-sm-12 filter-down">
-                            <input type="submit" className="filter-submit" value="ძებნა" />
-                        </div>
-                    </div>
+                    <SubmitButton />
                 </div>
             </form>
         );
