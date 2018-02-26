@@ -1,0 +1,136 @@
+.menu{
+    margin-top: 50px;
+}
+
+.parent {
+    padding-left: 50px;
+    padding-right: 50px;
+}
+
+.navbar-brand img {
+    width: 100px;
+}
+
+.priority-btn-red {
+    background-color: rgb(251, 96, 116) !important;
+}
+
+.navbar {
+    background: transparent !important;
+    border: none;
+    box-shadow: none;
+}
+
+.navbar .navbar-nav {
+    display: inline-block;
+    float: left;
+    margin-left: 120px;
+}
+
+.navbar .navbar-collapse {
+    text-align: center;
+}
+
+.navbar-default .navbar-nav > li > a {
+    color:#fff;
+    font-size: 11px;
+}
+
+.marked {
+    font-weight: bold;
+    display:inline-block;
+    width:40px;
+}
+
+.marked:before {
+    content:"•";
+}
+
+.favourite-badge {
+    background-color: #fff !important;
+    color:#00c0ff !important;
+    margin-top: -2px;
+    height: 15px;
+    width: 15px;
+    font-size: 9px;
+    padding-left: 5px;
+    text-align: center !important;
+}
+
+.favorite-ul {
+    padding-right: 50px;
+}
+
+.favourite-cursor {
+    cursor: url('../../assets/images/do-not-disturb-rounded-sign.png'), auto;
+    font-size: 9px !important;
+    font-weight: 700;
+}
+
+.icon-bar {
+    color:#fff !important;
+}
+
+.navbar-default .navbar-toggle {
+    border:none !important;
+}
+
+.navbar .navbar-toggle {
+    background: transparent !important;
+    color:#fff !important;
+}
+
+.navbar-default .navbar-toggle .icon-bar {
+    background-color:#fff !important;
+}
+
+.navbar-toggle {
+    border: none !important;
+    color:#fff !important;
+}
+
+.navbar-toggle:hover {
+    background: transparent !important;
+}
+
+.navbar-toggle::after {
+    background: transparent !important;
+}
+
+.navbar-toggle::before{
+    background: transparent !important;
+}
+
+.navbar {
+    border: 0;
+    font-family: AsGramatikaGeoMtavruli1;
+    margin-top: 20px;
+    padding-left: 50px;
+}
+
+.navbar-default div.navbar-collapse {
+    border-top:none;
+    box-shadow:none;
+}
+
+@media (max-width: 768px) {
+    .navbar .navbar-nav {
+        display: inline-block;
+        float: none;
+        margin-left: 0px !important;
+        vertical-align: top;
+        width:100%;
+        padding-left: 0 !important;
+    }
+
+    .navbar-right{
+        clear:both;
+        display: inline-block;
+        float: none;
+        vertical-align: bottom !important;
+    }
+
+    .navbar .navbar-collapse {
+        text-align: left;
+    }
+}

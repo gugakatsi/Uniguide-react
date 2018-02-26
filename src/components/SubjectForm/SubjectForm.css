@@ -1,0 +1,68 @@
+.filter-space {
+    margin-bottom: 20px;
+    margin-top: 55px;
+    padding-left: 40px;
+    padding-right: 50px;
+}
+
+.filters {
+    background: #f7f7f7;
+    padding:0 !important;
+    margin:0 !important;
+}
+
+.border-filter-top {
+    padding: 30px 0px 40px 0!important;
+    border-radius: 5px 5px 0 0;
+}
+
+.filter-title {
+    padding:0!important;
+    margin-top: 0;
+    margin-left: 0;
+    text-align: left;
+    width: 100%;
+    font-size: 11px;
+    font-family: AsGramatikaGeoMtavruli1;
+}
+
+.filter-trash {
+    display: block;
+    text-align: right;
+    color:#c6cdd4;
+    font-size: 9px;
+    font-weight: bold;
+    font-family: AsGramatikaGeoMtavruli1;
+}
+
+.filter-trash:hover {
+    color:#cdd3da;
+    opacity: 0.9;
+    text-decoration: none;
+}
+
+.filter-trash:focus {
+    color:#cdd3da !important;
+    text-decoration: none;
+}
+
+.main-filter {
+    padding-bottom:30px !important;
+}
+
+.filter-input, .filter-input-filled{
+    border-top:none;
+    border-left:none;
+    border-right:none;
+    border-bottom:2px solid #e1e1e1;
+    background: transparent;
+    outline: none;
+    padding: 2px;
+    padding-bottom: 10px;
+    font-size: 11px;
+    font-family: AsGramatika;
+}
+
+.filter-input-filled {
+    font-weight: bold;
+}

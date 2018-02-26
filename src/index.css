@@ -1,0 +1,25 @@
+@font-face {
+  font-family: AsGramatikaGeoMtavruli1;
+  src: url('assets/fonts/gramatika.ttf');
+}
+
+@font-face {
+  font-family: AsGramatika;
+  src: url('assets/fonts/tbc.ttf');
+}
+
+body {
+  padding: 0;
+  margin: 0;
+  background: #00c0ff no-repeat;
+  background-size: contain;
+}
+
+.custom-tooltip + .tooltip > .tooltip-inner {
+  background-color: #21C8FF;
+  font-size: 14px;
+}
+
+.custom-tooltip + .tooltip > .tooltip-arrow {
+  border-top-color: #21C8FF !important;
+}
