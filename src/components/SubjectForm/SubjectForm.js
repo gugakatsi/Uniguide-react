@@ -11,12 +11,21 @@ class SubjectForm extends Component {
     state = {
         ucxoEna: '',
         archeviti: '',
+        archevitiValue: '',
         damatebiti: '',
+        damatebitiValue: '',
         swavlebisEna: '',
         universiteti: '',
-        adgilebi: 0,
+        adgilebi: null,
         adgilmdebareoba: '',
-        gadasaxadi: 0,
+        gadasaxadi: null,
+        formData: {
+            UcxoEna: [],
+            Archeviti: [],
+            Swavlebis_Ena: [],
+            Universiteti: [],
+            Mdebareoba: [],
+        },
     };
 
     onChange = (event) => {
@@ -25,9 +34,40 @@ class SubjectForm extends Component {
         });
     };
 
+    onChangeText = (id, value) => {
+        this.setState({
+           [id]: value,
+        });
+    };
+
+    onChangeArcheviti = (id, subject) => {
+        this.setState({
+            [id]: subject.name,
+            [id+"Value"]: subject.value,
+        });
+    };
+
     onSubmit = (event) => {
         alert('submited ' + JSON.stringify(this.state));
+        if (this.state.archeviti === '' && this.state.universiteti === '' ) {
+            console.log('romelime airchie');
+        }
+
+        // onSuccess func
         event.preventDefault();
+    };
+
+    onFormDataReceived = (data) => {
+        this.setState({
+            formData: data[0],
+        });
+    };
+
+    componentDidMount() {
+        fetch('https://api-uniguide.herokuapp.com/v1/assets/form')
+            .then(response => response.json())
+            .then(data => this.onFormDataReceived(data))
+            .catch(error => alert(error))
     };
 
     render() {
@@ -53,13 +93,36 @@ class SubjectForm extends Component {
                             <DisabledPicker title={"ზოგადი უნარები"} />
                         </div>
                         <div className="col-md-2">
-                            <Picker placeholder={"უცხო ენა"} title={"აირჩიეთ უცხო ენა"} />
+                            <Picker
+                                placeholder={"უცხო ენა"}
+                                title={"აირჩიეთ უცხო ენა"}
+                                id={"ucxoEna"}
+                                value={this.state.ucxoEna}
+                                valueArray={this.state.formData["UcxoEna"]}
+                                onChange={this.onChangeText}
+                            />
                         </div>
                         <div className="col-md-2">
-                            <Picker placeholder={"არჩევითი"} title={"აირჩიეთ უცხო ენა"} />
+                            <Picker
+                                placeholder={"არჩევითი"}
+                                title={"აირჩიე არჩევითი საგანი"}
+                                id={"archeviti"}
+                                value={this.state.archeviti}
+                                valueArray={this.state.formData["Archeviti"]}
+                                onChange={this.onChangeArcheviti}
+                                isMapped={true}
+                            />
                         </div>
                         <div className="col-md-2">
-                            <Picker placeholder={"დამატებითი"} title={"აირჩიეთ უცხო ენა"} />
+                            <Picker
+                                placeholder={"დამატებითი"}
+                                title={"აირჩიე დამატებითი არჩევითი საგანი"}
+                                id={"damatebiti"}
+                                value={this.state.damatebiti}
+                                valueArray={this.state.formData["Archeviti"]}
+                                onChange={this.onChangeArcheviti}
+                                isMapped={true}
+                            />
                         </div>
                     </div>
                     <div className="row filters clearfix white top-padding">
@@ -69,10 +132,24 @@ class SubjectForm extends Component {
                     </div>
                     <div className="row filters clearfix white">
                         <div className="col-md-offset-1 col-md-2">
-                            <Picker title={""} placeholder={"სწავლების ენა"}/>
+                            <Picker
+                                placeholder={"სწავლების ენა"}
+                                title={"აირჩიე სწავლების ენა"}
+                                id={"swavlebisEna"}
+                                value={this.state.swavlebisEna}
+                                valueArray={this.state.formData["Swavlebis_Ena"]}
+                                onChange={this.onChangeText}
+                            />
                         </div>
                         <div className="col-md-2">
-                            <Picker title={""} placeholder={"უნივერსიტეტი"}/>
+                            <Picker
+                                placeholder={"უნივერსიტეტი"}
+                                title={"აირჩიე უნივერსიტეტი"}
+                                id={"universiteti"}
+                                value={this.state.universiteti}
+                                valueArray={this.state.formData["Universiteti"]}
+                                onChange={this.onChangeText}
+                            />
                         </div>
                         <div className="col-md-2">
                             <TextInput
@@ -83,7 +160,14 @@ class SubjectForm extends Component {
                             />
                         </div>
                         <div className="col-md-2">
-                            <Picker title={""} placeholder={"ადგილმდებარეობა"}/>
+                            <Picker
+                                placeholder={"ადგილმდებარეობა"}
+                                title={"აირჩიე ქალაქი"}
+                                id={"adgilmdebareoba"}
+                                value={this.state.adgilmdebareoba}
+                                valueArray={this.state.formData["Mdebareoba"]}
+                                onChange={this.onChangeText}
+                            />
                         </div>
                         <div className="col-md-2">
                             <TextInput
@@ -100,5 +184,10 @@ class SubjectForm extends Component {
         );
     }
 }
+
+SubjectForm.propTypes = {
+    onError: PropTypes.func,
+    onSuccess: PropTypes.func,
+};
 
 export default SubjectForm;

@@ -6,3 +6,83 @@
     top:5px;
     color:#bec6cf;
 }
+
+.modal {
+    top:30%;
+}
+
+.modal-list-item {
+    cursor: pointer
+}
+
+.modal-list a {
+    display: block;
+    color: gray;
+    font-family: AsGramatika !important;
+}
+
+.modal-title {
+    margin-left: 9px;
+    font-size: 12px;
+    font-weight: bold;
+    font-family: AsGramatika !important;
+}
+
+#gridSystemModalLabel {
+    color:#545454;
+    font-family: AsGramatikaGeoMtavruli1;
+}
+
+.modal-content {
+    background: #fff !important;
+}
+
+.modal .close {
+    margin-right: 7px;
+    color:#21c8ff;
+    opacity: 1.0 !important;
+}
+
+.modal .close:hover {
+    cursor: pointer;
+    opacity: 0.6;
+}
+
+.modal .modal-header{
+    border-bottom:none;
+    margin-bottom: 0px;
+    padding-bottom: 0px;
+}
+
+.modal-list{
+    width:95%;
+    margin:0px auto;
+    height:100px;
+    overflow-x: auto;
+    font-family: AsGramatikaGeoMtavruli1;
+}
+
+.modal-list a:hover{
+    text-decoration: none;
+}
+
+.modal-list::-webkit-scrollbar {
+    width: 0.5em;
+}
+
+.modal-list::-webkit-scrollbar-track {
+    -webkit-box-shadow: inset 0 0 2px rgba(0,0,0,0.3);
+}
+
+.modal-list::-webkit-scrollbar-thumb {
+    background-color:#21c8ff;
+    outline: 1px solid slategrey;
+}
+
+.modal-footer {
+    border-top: 0 solid black !important;
+}
+
+.modal-list a {
+    display: block;
+}
