@@ -6,7 +6,6 @@ import PropTypes from 'prop-types';
 class Picker extends Component {
 
     onItemClick = (value) => {
-        alert('clicked ' + value);
         this.props.onChange(this.props.id, value);
     };
 
@@ -54,6 +53,7 @@ class Picker extends Component {
                                                 return (
                                                     <a key={index}
                                                        className="modal-list-item"
+                                                       data-dismiss="modal"
                                                        value="language"
                                                        onClick={() => { this.onItemClick(item) }}>
                                                         {item.name}
@@ -63,6 +63,7 @@ class Picker extends Component {
                                                 return (
                                                     <a key={index}
                                                        className="modal-list-item"
+                                                       data-dismiss="modal"
                                                        value="language"
                                                        onClick={() => { this.onItemClick(item) }}>
                                                         {item}
