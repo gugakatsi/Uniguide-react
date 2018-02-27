@@ -1,8 +1,25 @@
 import React, { Component } from 'react';
 import './ChooseSubjects.css'
 import SubjectForm from "../components/SubjectForm/SubjectForm";
+import ErrorModal from "../components/modal/ErrorModal";
 
 class ChooseSubjects extends Component {
+    state = {
+        error: false,
+    };
+
+    showFormError = () => {
+        this.setState({
+            error: true,
+        });
+    };
+
+    hideError = () => {
+        this.setState({
+            error: false,
+        });
+    };
+
     render() {
         return(
             <div>
@@ -14,7 +31,9 @@ class ChooseSubjects extends Component {
                         </div>
                     </div>
                 </div>
-                <SubjectForm />
+                <SubjectForm onError={this.showFormError} />
+                {/* modals */}
+                <ErrorModal visible={this.state.error} onClose={this.hideError} />
             </div>
         );
     }

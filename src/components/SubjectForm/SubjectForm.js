@@ -16,9 +16,9 @@ class SubjectForm extends Component {
         damatebitiValue: '',
         swavlebisEna: '',
         universiteti: '',
-        adgilebi: null,
+        adgilebi: undefined,
         adgilmdebareoba: '',
-        gadasaxadi: null,
+        gadasaxadi: undefined,
         formData: {
             UcxoEna: [],
             Archeviti: [],
@@ -51,10 +51,28 @@ class SubjectForm extends Component {
         alert('submited ' + JSON.stringify(this.state));
         if (this.state.archeviti === '' && this.state.universiteti === '' ) {
             console.log('romelime airchie');
+            this.props.onError();
         }
 
         // onSuccess func
         event.preventDefault();
+    };
+
+    // i am i gonna go to hell? :)
+    clearForm = () => {
+        this.setState({
+            ucxoEna: '',
+            archeviti: '',
+            archevitiValue: '',
+            damatebiti: '',
+            damatebitiValue: '',
+            swavlebisEna: '',
+            universiteti: '',
+            adgilebi: undefined,
+            adgilmdebareoba: '',
+            gadasaxadi: undefined,
+        });
+        document.getElementById('form').reset();
     };
 
     onFormDataReceived = (data) => {
@@ -72,14 +90,14 @@ class SubjectForm extends Component {
 
     render() {
         return(
-            <form method="post" onSubmit={this.onSubmit}>
+            <form method="post" onSubmit={this.onSubmit} id={"form"}>
                 <div className="container filter-space">
                     <div className="row filters border-filter-top">
                         <div className="col-md-offset-1 col-md-7 col-sm-6 col-xs-12">
                             <p className="filter-title">ძირითადი <b>ფილტრები</b></p>
                         </div>
                         <div className="col-md-3 col-sm-6 col-xs-12">
-                            <a href="#" className="filter-trash" id="clear-button">
+                            <a href="#" className="filter-trash" id="clear-button" onClick={this.clearForm}>
                                 <span className="glyphicon glyphicon-trash" style={{marginRight:20}}/>
                                 მონაცემების გასუფთავება
                             </a>
