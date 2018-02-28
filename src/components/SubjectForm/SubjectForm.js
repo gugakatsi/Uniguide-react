@@ -16,9 +16,9 @@ class SubjectForm extends Component {
         damatebitiValue: '',
         swavlebisEna: '',
         universiteti: '',
-        adgilebi: undefined,
+        adgilebi: "",
         adgilmdebareoba: '',
-        gadasaxadi: undefined,
+        gadasaxadi: "",
         formData: {
             UcxoEna: [],
             Archeviti: [],
@@ -68,9 +68,9 @@ class SubjectForm extends Component {
             damatebitiValue: '',
             swavlebisEna: '',
             universiteti: '',
-            adgilebi: undefined,
+            adgilebi: "",
             adgilmdebareoba: '',
-            gadasaxadi: undefined,
+            gadasaxadi: "",
         });
         document.getElementById('form').reset();
     };

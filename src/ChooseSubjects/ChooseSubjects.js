@@ -33,7 +33,12 @@ class ChooseSubjects extends Component {
                 </div>
                 <SubjectForm onError={this.showFormError} />
                 {/* modals */}
-                <ErrorModal visible={this.state.error} onClose={this.hideError} />
+                <ErrorModal
+                    visible={this.state.error}
+                    onClose={this.hideError}
+                    problemTitle={"დაფიქსირდა შეცდომა"}
+                    problemContent={"აირჩიეთ არჩევითი საგანი ან უნივერსიტეტი"}
+                />
             </div>
         );
     }

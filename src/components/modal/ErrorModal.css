@@ -1,0 +1,29 @@
+.error-header {
+    background-color: #F9FAFB
+}
+
+.error-title {
+    font-size: 17px;
+    padding-bottom: 15px;
+}
+
+.error-icon {
+    color: red;
+    margin-top: 10px;
+    margin-right: 5px;
+}
+
+.error-content {
+    font-size: 14px;
+    font-family: AsGramatika;
+}
+
+.error-close-button {
+    border: 1px solid #21c8ff !important;
+    color: #21c8ff !important;
+    background-color: #FFF !important;
+}
+
+.error-close-button:hover {
+    background-color: #dbdbdb;
+}
