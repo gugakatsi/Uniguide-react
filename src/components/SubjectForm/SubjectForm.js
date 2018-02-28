@@ -5,6 +5,7 @@ import DisabledPicker from "./Inputs/DisabledPicker/DisabledPicker";
 import Picker from "./Inputs/Picker/Picker";
 import TextInput from "./Inputs/TextInput/TextInput";
 import SubmitButton from "./SubmitButton";
+import InputPicker from "./Inputs/Picker/InputPicker/InputPicker";
 
 class SubjectForm extends Component {
 
@@ -34,7 +35,7 @@ class SubjectForm extends Component {
         });
     };
 
-    onChangeText = (id, value) => {
+    onChangePicker = (id, value) => {
         this.setState({
            [id]: value,
         });
@@ -117,7 +118,7 @@ class SubjectForm extends Component {
                                 id={"ucxoEna"}
                                 value={this.state.ucxoEna}
                                 valueArray={this.state.formData["UcxoEna"]}
-                                onChange={this.onChangeText}
+                                onChange={this.onChangePicker}
                             />
                         </div>
                         <div className="col-md-2">
@@ -156,17 +157,17 @@ class SubjectForm extends Component {
                                 id={"swavlebisEna"}
                                 value={this.state.swavlebisEna}
                                 valueArray={this.state.formData["Swavlebis_Ena"]}
-                                onChange={this.onChangeText}
+                                onChange={this.onChangePicker}
                             />
                         </div>
                         <div className="col-md-2">
-                            <Picker
+                            <InputPicker
                                 placeholder={"უნივერსიტეტი"}
                                 title={"აირჩიე უნივერსიტეტი"}
                                 id={"universiteti"}
                                 value={this.state.universiteti}
                                 valueArray={this.state.formData["Universiteti"]}
-                                onChange={this.onChangeText}
+                                onChange={this.onChangePicker}
                             />
                         </div>
                         <div className="col-md-2">
@@ -184,7 +185,7 @@ class SubjectForm extends Component {
                                 id={"adgilmdebareoba"}
                                 value={this.state.adgilmdebareoba}
                                 valueArray={this.state.formData["Mdebareoba"]}
-                                onChange={this.onChangeText}
+                                onChange={this.onChangePicker}
                             />
                         </div>
                         <div className="col-md-2">

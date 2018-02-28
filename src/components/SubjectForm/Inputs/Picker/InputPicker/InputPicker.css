@@ -1,0 +1,15 @@
+.modal-list-university {
+    width: 100% !important;
+    margin: 0 auto;
+    height: 200px !important;
+    overflow-x: auto;
+    font-family: AsGramatikaGeoMtavruli1;
+}
+
+.modal-content {
+    width: 150%
+}
+
+.university-item {
+    margin-bottom: 20px !important;
+}
