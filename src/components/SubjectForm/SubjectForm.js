@@ -174,7 +174,8 @@ class SubjectForm extends Component {
                             <TextInput
                                 placeholder={"მინ. ადგილები"}
                                 onChange={this.onChange}
-                                id={"adgilebi"}
+                                id="adgilebi"
+                                type={"number"}
                                 value={this.state.adgilebi}
                             />
                         </div>
@@ -192,6 +193,7 @@ class SubjectForm extends Component {
                             <TextInput
                                 placeholder={"გადასახადი"}
                                 onChange={this.onChange}
+                                type={"number"}
                                 id={"gadasaxadi"}
                                 value={this.state.gadasaxadi}
                             />

@@ -13,3 +13,9 @@
 .university-item {
     margin-bottom: 20px !important;
 }
+
+@media(max-width: 800px) {
+    .modal-content {
+        width: 95%;
+    }
+}
