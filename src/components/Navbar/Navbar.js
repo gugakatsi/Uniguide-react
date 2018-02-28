@@ -32,7 +32,7 @@ class Navbar extends Component {
                                 </a>
                             </li>
                             <li>
-                                <a href="/score" style={{
+                                <a href="/search" style={{
                                     fontWeight: `${currentPath === '/score' ? '1000' : ''}`
                                 }}>
                                     <span className={`${currentPath === '/score' ? 'marked' : ''}`}/>
