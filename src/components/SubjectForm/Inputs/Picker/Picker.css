@@ -8,7 +8,7 @@
 }
 
 .modal {
-    top:30%;
+    top: 30%;
 }
 
 .modal-list-item {
@@ -54,10 +54,10 @@
     padding-bottom: 0px;
 }
 
-.modal-list{
-    width:95%;
-    margin:0px auto;
-    height:100px;
+.modal-list {
+    width: 95%;
+    margin: 0 auto;
+    height: 100px;
     overflow-x: auto;
     font-family: AsGramatikaGeoMtavruli1;
 }

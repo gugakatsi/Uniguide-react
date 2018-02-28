@@ -16,7 +16,7 @@ class Picker extends Component {
                     type="text"
                     value={this.props.value}
                     data-toggle="modal"
-                    className="filter-input "
+                    className="filter-input"
                     data-target={"."+this.props.id}
                     id={this.props.id}
                     placeholder={this.props.placeholder}

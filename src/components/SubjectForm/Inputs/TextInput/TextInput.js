@@ -1,27 +1,38 @@
-import React, { Component } from 'react';
+import React from 'react';
 import PropTypes from 'prop-types';
 import './TextInput.css';
 import '../shared.css';
 
-class TextInput extends Component {
-    render() {
-        return(
-            <input
-                type="number"
-                placeholder={this.props.placeholder}
-                name={this.props.id}
-                className="filter-input"
-                onChange={this.props.onChange}
-                value={this.props.value}
-                style={{width: '100%', marginBottom: 5}} />
-        );
-    }
-}
+const TextInput = ({type, placeholder, id, onChange, value, color}) => {
+    return(
+        <input
+            type={type}
+            placeholder={placeholder}
+            name={id}
+            className="filter-input"
+            onChange={onChange}
+            value={value}
+            style={{
+                width: '100%',
+                marginBottom: 5,
+                borderBottom: 2,
+                borderBottomColor: color,
+                borderBottomStyle: 'solid',
+            }}
+        />
+    );
+};
+
+TextInput.defaultProps = {
+    color: '#e1e1e1'
+};
 
 TextInput.propTypes = {
+    color: PropTypes.string,
     placeholder: PropTypes.string,
     onChange: PropTypes.func,
     id: PropTypes.string,
+    type: PropTypes.string,
     value: PropTypes.number,
 };
 
