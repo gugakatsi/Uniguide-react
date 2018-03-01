@@ -1,0 +1,18 @@
+.result-details {
+    outline: none;
+    float: right;
+    background: #21c8ff;
+    color: #fff;
+    border-radius: 100%;
+    width: 40px;
+    height: 40px;
+    text-align: center;
+    border: none;
+    margin-top: 5px;
+}
+
+.result-details span {
+    display: inline-block;
+    margin: 10px auto;
+    font-size: 10px;
+}

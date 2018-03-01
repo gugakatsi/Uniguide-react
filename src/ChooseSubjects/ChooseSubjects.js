@@ -2,10 +2,39 @@ import React, { Component } from 'react';
 import './ChooseSubjects.css';
 import SubjectForm from "../components/SubjectForm/SubjectForm";
 import ErrorModal from "../components/modal/ErrorModal";
+import Header from "./Header/Header";
+import MainPanel from "./MainPanel";
+import ResultPanel from "./Results/ResultPanel";
 
 class ChooseSubjects extends Component {
     state = {
+        loading: false,
         error: false,
+        hasResult: true,
+        faculties: [],
+    };
+
+    onSuccess = (formData) => {
+        this.setState({
+            hasResult: true,
+        })
+    };
+
+    displayPanelContent = () => {
+        if (this.state.hasResult) {
+            return(
+                <ResultPanel
+                    faculties={this.state.faculties}
+                />
+            );
+        } else {
+            return(
+                <SubjectForm
+                    onError={this.showFormError}
+                    onSuccess={this.onSuccess}
+                />
+            );
+        }
     };
 
     showFormError = () => {
@@ -23,15 +52,12 @@ class ChooseSubjects extends Component {
     render() {
         return(
             <div>
-                <div className="container header">
-                    <div className="row">
-                        <div className="col-md-12">
-                            <h1><b>მოძებნე სასურველი უნივერსიტეტი</b></h1>
-                            <p><b>ფაკულტეტის მოხერხებული ფილტრები</b></p>
-                        </div>
-                    </div>
-                </div>
-                <SubjectForm onError={this.showFormError} />
+                <Header
+                    hasResult={this.state.hasResult}
+                />
+                <MainPanel hasResult={this.state.hasResult} clearForm={this.hideError}>
+                    {this.displayPanelContent()}
+                </MainPanel>
                 {/* modals */}
                 <ErrorModal
                     visible={this.state.error}

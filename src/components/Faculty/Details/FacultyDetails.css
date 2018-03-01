@@ -1,0 +1,23 @@
+:local(.search_faculty_field) {
+    color: darkgray;
+    font-size: 9px;
+    font-weight: bold;
+    margin-top:10px;
+    font-family: AsGramatikaGeoMtavruli1;
+    margin-bottom: 5;
+}
+
+:local(.search_faculty_title) {
+    font-family: AsGramatikaGeoMtavruli1;
+    font-size: 10px;
+    font-weight: bold;
+    color: #878787;
+}
+
+:local(.search_detail_faculty) {
+    margin-top: 15px;
+    color:#00c0ff;
+    font-size: 10px;
+    font-weight: bold;
+    font-family: AsGramatikaGeoMtavruli1;
+}

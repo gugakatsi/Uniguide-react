@@ -1,0 +1,11 @@
+.load-more-button {
+    width:100%;
+    font-family: AsGramatikaGeoMtavruli1;
+    color:#fff;
+    background: #00c0ff;
+    outline: none;
+    padding: 10px 0;
+    margin-bottom: 30px;
+    border: none;
+    border-radius: 5px;
+}

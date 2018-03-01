@@ -1,0 +1,39 @@
+.priority-list {
+    border:none !important;
+    border-radius: none !important;
+    list-style: none;
+    width:100%;
+    margin-bottom: 20px;
+}
+
+.priority-list-item {
+    list-style: none;
+    border-bottom: 1px solid #ccc !important;
+    width: 100%;
+    padding:10px 0 10px 0;
+    font-family: 12px;
+    color:#a3a3a3;
+    font-family: AsGramatikaGeoMtavruli1;
+}
+
+.priority-badge {
+    margin-right:5px;
+    background: #ccc;
+    border-radius: 100%;
+}
+
+.list-title{
+    font-size: 11px;
+}
+
+.priority-details{
+    color:#ccc;
+    border: none;
+    background: transparent;
+    outline: none;
+    font-size: 9px;
+}
+
+.priority-details:hover{
+    color:#ccc;
+}

@@ -1,0 +1,13 @@
+.search-result {
+    font-size: 24px;
+    font-family: AsGramatikaGeoMtavruli1;
+    color:#fff;
+}
+
+.search-result .underline{
+    text-decoration: underline;
+}
+
+.underline {
+    padding-top: 15px !important;
+}

@@ -21,7 +21,7 @@ const TopPanel = ({clearForm, type, func, func1}) => {
             <div className="row filters search-top padding-filter" id="filter-menu-top">
                 <div className="col-md-offset-1 col-md-4 col-sm-12 col-xs-12">
                     <button className="result-show-filter" id="show-filter">
-                        <span className="glyphicon glyphicon-align-center filter-icon" style={{color: 'rgb(68, 68, 68)'}}/>
+                        <span className="glyphicon glyphicon-align-center filter-icon" style={{color: 'rgb(68, 68, 68)', marginRight: 20}}/>
                         <span className="show-filter-text" style={{color: 'rgb(68, 68, 68)'}}>ფილტრის ჩვენება</span>
                     </button>
                 </div>

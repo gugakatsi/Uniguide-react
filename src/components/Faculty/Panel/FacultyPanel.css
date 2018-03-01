@@ -1,0 +1,42 @@
+.search-faculty-name, .search-faculty-field {
+    color: #b6b6b6;
+    font-size: 10px;
+    margin-top: 13px;
+    font-family: AsGramatikaGeoMtavruli1;
+    margin-bottom: 0;
+}
+
+.search-faculty-name {
+    font-weight: bold;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+}
+
+.search-faculty-title {
+    font-family: AsGramatikaGeoMtavruli1;
+    font-size: 9px;
+    font-weight: bold;
+    color: #878787;
+}
+
+.search-faculty {
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border: 1px solid #e1e1e1;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+.search-faculty-border{
+    margin-top:5px;
+    /*margin-bottom: 5px;
+    border-bottom:1px solid #e1e1e1;*/
+}
+
+.faculty-buttons {
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
