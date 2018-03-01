@@ -1,0 +1,63 @@
+.search-top {
+    border-radius: 5px 5px 0 0;
+    padding: 20px 0;
+    background: #f2f2f2;
+}
+
+.padding-filter {
+    padding-bottom: 30px !important;
+    padding-top: 30px !important;
+}
+
+.result-show-filter {
+    display: block;
+    text-align: left;
+    color:#444;
+    border:none;
+    background: transparent;
+    outline: none;
+    font-size: 11px;
+    font-weight: bold;
+    font-family: AsGramatikaGeoMtavruli1;
+}
+
+.result-show-filter:hover {
+    text-decoration: none;
+    color:#7b7b7b;
+    opacity: 0.8;
+}
+
+.clean-data:focus{
+    display: block;
+    text-align: left;
+    color:#7b7b7b;
+    border:none;
+    background: transparent;
+    outline: none;
+    font-family: AsGramatikaGeoMtavruli1;
+
+}
+
+.clear-result{
+    float:right;
+    color: gray;
+    font-size: 10px;
+}
+
+.result-show-filter{
+    display: block;
+    text-align: left;
+    color:#444;
+    border:none;
+    background: transparent;
+    outline: none;
+    font-size: 11px;
+    font-weight: bold;
+    font-family: AsGramatikaGeoMtavruli1;
+}
+
+.result-show-filter:hover {
+    text-decoration: none;
+    color:#7b7b7b;
+    opacity: 0.8;
+}

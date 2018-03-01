@@ -6,6 +6,7 @@ import Picker from "./Inputs/Picker/Picker";
 import TextInput from "./Inputs/TextInput/TextInput";
 import SubmitButton from "./SubmitButton";
 import InputPicker from "./Inputs/Picker/InputPicker/InputPicker";
+import TopPanel from "./TopPanel/TopPanel";
 
 class SubjectForm extends Component {
 
@@ -93,17 +94,7 @@ class SubjectForm extends Component {
         return(
             <form method="post" onSubmit={this.onSubmit} id={"form"}>
                 <div className="container filter-space">
-                    <div className="row filters border-filter-top">
-                        <div className="col-md-offset-1 col-md-7 col-sm-6 col-xs-12">
-                            <p className="filter-title">ძირითადი <b>ფილტრები</b></p>
-                        </div>
-                        <div className="col-md-3 col-sm-6 col-xs-12">
-                            <a href="#" className="filter-trash" id="clear-button" onClick={this.clearForm}>
-                                <span className="glyphicon glyphicon-trash" style={{marginRight:20}}/>
-                                მონაცემების გასუფთავება
-                            </a>
-                        </div>
-                    </div>
+                    <TopPanel clearForm={this.clearForm} type={true} />
                     <div className="row filters clearfix main-filter">
                         <div className="col-md-offset-1 col-md-2">
                             <DisabledPicker title={"ქართული"} />

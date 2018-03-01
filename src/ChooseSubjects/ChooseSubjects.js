@@ -1,5 +1,5 @@
 import React, { Component } from 'react';
-import './ChooseSubjects.css'
+import './ChooseSubjects.css';
 import SubjectForm from "../components/SubjectForm/SubjectForm";
 import ErrorModal from "../components/modal/ErrorModal";
 
