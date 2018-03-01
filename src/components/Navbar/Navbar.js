@@ -1,11 +1,9 @@
-import React, { Component } from 'react';
+import React from 'react';
 import PropTypes from 'prop-types';
 import Logo from '../../assets/images/logo-new.png';
 import './Navbar.css';
 
-class Navbar extends Component {
-    render() {
-        const currentPath = this.props.currentPath;
+const Navbar = ({currentPath}) => {
         return(
             <nav className="navbar navbar-default menu">
                 <div className="container">
@@ -49,8 +47,7 @@ class Navbar extends Component {
                 </div>
             </nav>
         );
-    }
-}
+};
 
 Navbar.propTypes = {
     currentPath: PropTypes.string,
