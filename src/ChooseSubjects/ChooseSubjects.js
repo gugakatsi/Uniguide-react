@@ -10,7 +10,7 @@ class ChooseSubjects extends Component {
     state = {
         loading: false,
         error: false,
-        hasResult: true,
+        hasResult: false,
         faculties: [],
     };
 

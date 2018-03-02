@@ -6,7 +6,7 @@ const FacultyDetails = () => {
         return(
             <div className="col-md-8 details-left" style={{
                 marginLeft: 10,
-                marginTop: 20,
+                marginRight: -10,
             }}>
                 <p className={styles.search_detail_faculty}>დეტალური ინფორმაცია</p>
                 <div className="row">

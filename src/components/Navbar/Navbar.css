@@ -1,4 +1,4 @@
-.menu{
+.menu {
     margin-top: 50px;
 }
 
@@ -38,8 +38,9 @@
 
 .marked {
     font-weight: bold;
-    display:inline-block;
-    width:40px;
+    display: inline-block;
+    width: 40px;
+    font-size: 8px;
 }
 
 .marked:before {

@@ -2,38 +2,43 @@
     border:none !important;
     border-radius: none !important;
     list-style: none;
-    width:100%;
+    width: 100%;
     margin-bottom: 20px;
 }
 
 .priority-list-item {
+    margin-top: 8px;
     list-style: none;
     border-bottom: 1px solid #ccc !important;
     width: 100%;
-    padding:10px 0 10px 0;
-    font-family: 12px;
+    padding: 10px 0 15px 0;
     color:#a3a3a3;
     font-family: AsGramatikaGeoMtavruli1;
 }
 
 .priority-badge {
-    margin-right:5px;
+    margin-top: 2px;
+    margin-right: 5px;
     background: #ccc;
-    border-radius: 100%;
+    border-radius: 70%;
+    width: 0.50%;
+    font-size: 8px;
+    padding-right: 8px;
 }
 
-.list-title{
-    font-size: 11px;
+.list-title {
+    font-size: 9px;
+    font-weight: bold;
 }
 
-.priority-details{
-    color:#ccc;
+.priority-details {
+    color: #ccc;
     border: none;
     background: transparent;
     outline: none;
     font-size: 9px;
 }
 
-.priority-details:hover{
+.priority-details:hover {
     color:#ccc;
 }

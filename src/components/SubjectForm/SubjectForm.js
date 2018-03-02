@@ -54,9 +54,10 @@ class SubjectForm extends Component {
         if (this.state.archeviti === '' && this.state.universiteti === '' ) {
             console.log('romelime airchie');
             this.props.onError();
+        } else {
+            this.props.onSuccess(this.state);
         }
 
-        // onSuccess func
         event.preventDefault();
     };
 

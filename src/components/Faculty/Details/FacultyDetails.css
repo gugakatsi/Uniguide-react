@@ -2,7 +2,7 @@
     color: darkgray;
     font-size: 9px;
     font-weight: bold;
-    margin-top:10px;
+    margin-top: 10px;
     font-family: AsGramatikaGeoMtavruli1;
     margin-bottom: 5;
 }
@@ -15,7 +15,6 @@
 }
 
 :local(.search_detail_faculty) {
-    margin-top: 15px;
     color:#00c0ff;
     font-size: 10px;
     font-weight: bold;

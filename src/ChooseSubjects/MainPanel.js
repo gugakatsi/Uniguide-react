@@ -6,7 +6,7 @@ class MainPanel extends Component {
         const {clearForm, hasResult} = this.props;
         return(
             <div className="container filter-space">
-                <TopPanel clearForm={clearForm} type={false} />
+                <TopPanel clearForm={clearForm} hasResult={hasResult} />
                 {this.props.children}
             </div>
         );

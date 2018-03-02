@@ -1,12 +1,9 @@
 import React from 'react';
 import './FacultyPanel.css';
 import FabButton from "../FabButton/FabButton";
-import FacultyDetails from "../Details/FacultyDetails";
-import Subjects from "../Subject/Subjects";
+import MainDetails from "../MainDetails/MainDetails";
 
-let show = false;
-
-const FacultyPanel = ({isCollapsed}) => {
+const FacultyPanel = ({onFavoriteClick, onArrowClick, detailsVisible}) => {
     return(
         <div id="facultyItem">
             <div className="row search-faculty">
@@ -36,20 +33,18 @@ const FacultyPanel = ({isCollapsed}) => {
 
                 <div className={"faculty-buttons"}>
                     <FabButton
+                        onClick={onFavoriteClick}
                         color={"#21C8FF"}
                         Icon={"glyphicon glyphicon-heart-empty"}
                     />
                     <FabButton
-                        onClick={() => {
-                            show = !show;
-                        }}
+                        onClick={() => { onArrowClick(detailsVisible) }}
                         color={"#21C8FF"}
                         Icon={"glyphicon-menu-down"}
                     />
                 </div>
 
-                <FacultyDetails />
-                <Subjects />
+                <MainDetails visible={detailsVisible} />
             </div>
         </div>
     )

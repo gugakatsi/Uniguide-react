@@ -1,8 +1,9 @@
 import React from 'react';
 import './TopPanel.css';
 
-const TopPanel = ({clearForm, type, func, func1}) => {
-    if (type) {
+// TODO
+const TopPanel = ({clearForm, hasResult, func, func1}) => {
+    if (hasResult === false) {
         return(
             <div className="row filters border-filter-top">
                 <div className="col-md-offset-1 col-md-7 col-sm-6 col-xs-12">
