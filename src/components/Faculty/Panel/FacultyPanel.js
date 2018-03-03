@@ -33,7 +33,7 @@ const FacultyPanel = ({onFavoriteClick, onArrowClick, detailsVisible}) => {
 
                 <div className={"faculty-buttons"}>
                     <FabButton
-                        onClick={onFavoriteClick}
+                        onClick={() => { onFavoriteClick('0010101') }}
                         color={"#21C8FF"}
                         Icon={"glyphicon glyphicon-heart-empty"}
                     />
@@ -44,7 +44,9 @@ const FacultyPanel = ({onFavoriteClick, onArrowClick, detailsVisible}) => {
                     />
                 </div>
 
-                <MainDetails visible={detailsVisible} />
+                <MainDetails
+                    visible={detailsVisible}
+                />
             </div>
         </div>
     )

@@ -1,12 +1,14 @@
 import React from 'react';
 import FacultyDetails from "../Details/FacultyDetails";
 import Subjects from "../Subject/Subjects";
+import './MainDetails.css';
 
 const MainDetails = ({visible}) => {
     if (visible) {
         return(
             <div>
-                <div className="col-md-12" style={border} />
+                <div className="col-md-12 border-faculty" />
+                <div className="clearfix faculty-card border-clearfix" />
                 <FacultyDetails />
                 <Subjects />
             </div>
@@ -14,14 +16,6 @@ const MainDetails = ({visible}) => {
     } else {
         return null;
     }
-};
-
-const border = {
-    marginTop: 10,
-    marginBottom: 20,
-    borderBottom: 1,
-    borderBottomStyle: 'solid',
-    borderBottomColor: '#e1e1e1',
 };
 
 export default MainDetails;

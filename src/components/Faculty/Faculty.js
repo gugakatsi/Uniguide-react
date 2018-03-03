@@ -12,8 +12,12 @@ class Faculty extends Component {
         })
     };
 
-    onFavoriteClick = () => {
+    onFavoriteClick = (facultyId) => {
+        localStorage.setItem(facultyId, facultyId);
+    };
 
+    checkFavorite = (facultyId) => {
+        // TODO
     };
 
     render() {

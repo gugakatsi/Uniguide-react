@@ -30,7 +30,7 @@
 }
 
 .search-faculty-border{
-    margin-top:5px;
+    margin-top: 5px;
     /*margin-bottom: 5px;
     border-bottom:1px solid #e1e1e1;*/
 }
@@ -39,4 +39,11 @@
     flex-direction: row;
     justify-content: center;
     align-items: center;
+}
+
+@media (max-width: 768px) {
+    .search-faculty {
+        width:99%;
+        margin:10px auto;
+    }
 }

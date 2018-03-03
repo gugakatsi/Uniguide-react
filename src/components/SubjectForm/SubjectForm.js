@@ -50,9 +50,7 @@ class SubjectForm extends Component {
     };
 
     onSubmit = (event) => {
-        alert('submited ' + JSON.stringify(this.state));
         if (this.state.archeviti === '' && this.state.universiteti === '' ) {
-            console.log('romelime airchie');
             this.props.onError();
         } else {
             this.props.onSuccess(this.state);

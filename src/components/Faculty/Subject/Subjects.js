@@ -5,7 +5,7 @@ import './SubjectItem.css';
 const Subjects = () => {
     return(
         <div className="col-md-4 details-right" style={{marginLeft: 0}}>
-            <p className="search-detail-faculty" style={headerStyle}>
+            <p className="search-detail-faculty priority-list-header">
                 საგნების პრიორიტეტები
             </p>
             <div className="priority-list">
@@ -19,7 +19,6 @@ const Subjects = () => {
 };
 
 const headerStyle = {
-    //marginTop: 20,
     color: '#00c0ff',
     fontSize: 10,
     fontWeight: 'bold',
