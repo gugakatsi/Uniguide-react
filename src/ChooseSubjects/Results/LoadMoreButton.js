@@ -8,7 +8,7 @@ const LoadMoreButton = ({onClick}) => {
             className="load-more-button"
             style={{
                 width: '100%',
-                margin: 15,
+                fontWeight: 'bold',
                 padding: 10
             }}>
             ჩატვირთე მეტი

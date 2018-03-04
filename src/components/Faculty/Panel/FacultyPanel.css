@@ -6,6 +6,11 @@
     margin-bottom: 0;
 }
 
+.search-faculty-field {
+    font-weight: bold;
+    color: #b6b6b6;
+}
+
 .search-faculty-name {
     font-weight: bold;
     overflow: hidden;
@@ -29,7 +34,7 @@
     border-radius: 5px;
 }
 
-.search-faculty-border{
+.search-faculty-border {
     margin-top: 5px;
     /*margin-bottom: 5px;
     border-bottom:1px solid #e1e1e1;*/
@@ -41,9 +46,25 @@
     align-items: center;
 }
 
+.faculty-name-container-margin {
+    margin-left: -70px;
+}
+
 @media (max-width: 768px) {
     .search-faculty {
-        width:99%;
-        margin:10px auto;
+        width: 99%;
+        margin: 10px auto;
+    }
+
+    .search-faculty-title {
+        padding-left: 10px;
+    }
+
+    .search-faculty-field {
+        padding-left: 10px;
+    }
+
+    .faculty-name-container-margin {
+        margin-left: -5px;
     }
 }

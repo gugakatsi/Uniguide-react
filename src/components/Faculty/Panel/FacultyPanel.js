@@ -18,7 +18,7 @@ const FacultyPanel = ({onFavoriteClick, onArrowClick, detailsVisible}) => {
                         }}
                     />
                 </div>
-                <div className="col-md-4 col-xs-9 col-sm-4" style={{marginLeft: -70}}>
+                <div className="col-md-4 col-xs-9 col-sm-4 faculty-name-container-margin">
                     <p className="search-faculty-name" id="universityName">ივანე ჯავახიშვილის სახემწიფო უნივერსიტეტი</p>
                 </div>
                 <div className="col-md-3 col-xs-12 col-sm-4">

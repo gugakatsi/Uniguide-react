@@ -10,10 +10,11 @@
 }
 
 .result-show-filter {
+    margin-right: -20px;
     display: block;
     text-align: left;
-    color:#444;
-    border:none;
+    color: #444;
+    border: none;
     background: transparent;
     outline: none;
     font-size: 11px;
@@ -27,7 +28,7 @@
     opacity: 0.8;
 }
 
-.clean-data:focus{
+.clean-data:focus {
     display: block;
     text-align: left;
     color:#7b7b7b;
@@ -35,29 +36,37 @@
     background: transparent;
     outline: none;
     font-family: AsGramatikaGeoMtavruli1;
-
 }
 
-.clear-result{
-    float:right;
+.clear-result {
+    float: right;
     color: gray;
     font-size: 10px;
 }
 
-.result-show-filter{
-    display: block;
-    text-align: left;
-    color:#444;
-    border:none;
-    background: transparent;
-    outline: none;
-    font-size: 11px;
-    font-weight: bold;
-    font-family: AsGramatikaGeoMtavruli1;
-}
-
 .result-show-filter:hover {
     text-decoration: none;
     color:#7b7b7b;
     opacity: 0.8;
+}
+
+.show-filter-button-margin {
+    margin-left: -20px;
+}
+
+@media(max-width:992px) {
+    .result-show-filter {
+        display: block;
+        text-align: center;
+    }
+    .clear-result {
+        margin-top: 10px;
+        display: block;
+        float: none;
+        text-align: left;
+    }
+
+    .show-filter-button-margin {
+        margin-left: 0;
+    }
 }

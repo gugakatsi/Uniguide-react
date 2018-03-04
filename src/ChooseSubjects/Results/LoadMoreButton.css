@@ -1,5 +1,5 @@
 .load-more-button {
-    width:100%;
+    width: 100%;
     font-family: AsGramatikaGeoMtavruli1;
     color:#fff;
     background: #00c0ff;
@@ -8,4 +8,5 @@
     margin-bottom: 30px;
     border: none;
     border-radius: 5px;
+    box-shadow: 0 10px 28px -7px rgba(0,0,0,0.1);
 }
