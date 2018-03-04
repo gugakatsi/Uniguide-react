@@ -3,7 +3,7 @@ import './FacultyPanel.css';
 import FabButton from "../FabButton/FabButton";
 import MainDetails from "../MainDetails/MainDetails";
 
-const FacultyPanel = ({onFavoriteClick, onArrowClick, detailsVisible}) => {
+const FacultyPanel = ({faculty, onFavoriteClick, onArrowClick, detailsVisible}) => {
     return(
         <div id="facultyItem">
             <div className="row search-faculty">
@@ -23,7 +23,7 @@ const FacultyPanel = ({onFavoriteClick, onArrowClick, detailsVisible}) => {
                 </div>
                 <div className="col-md-3 col-xs-12 col-sm-4">
                     <p className="search-faculty-field">ფაკულტეტი</p>
-                    <p className="search-faculty-title" id="faculty">ქართული ფილოლოგია</p>
+                    <p className="search-faculty-title" id="faculty">{faculty}</p>
                 </div>
 
                 <div className="col-md-2 col-xs-6 col-sm-2" style={{marginRight: 10}}>

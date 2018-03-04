@@ -94,10 +94,14 @@ class SubjectForm extends Component {
             <form method="post" onSubmit={this.onSubmit} id={"form"}>
                 <div className="row filters clearfix main-filter">
                     <div className="col-md-offset-1 col-md-2">
-                        <DisabledPicker title={"ქართული"} />
+                        <DisabledPicker
+                            title={"ქართული"}
+                        />
                     </div>
                     <div className="col-md-2">
-                        <DisabledPicker title={"ზოგადი უნარები"} />
+                        <DisabledPicker
+                            title={"ზოგადი უნარები"}
+                        />
                     </div>
                     <div className="col-md-2">
                         <Picker

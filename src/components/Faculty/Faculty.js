@@ -1,5 +1,6 @@
 import React, {Component} from 'react';
 import FacultyPanel from "./Panel/FacultyPanel";
+import PropTypes from 'prop-types';
 
 class Faculty extends Component {
     state = {
@@ -23,6 +24,7 @@ class Faculty extends Component {
     render() {
         return(
             <FacultyPanel
+                faculty={this.props.faculty}
                 onFavoriteClick={this.onFavoriteClick}
                 onArrowClick={this.onArrowClick}
                 detailsVisible={this.state.isDetailsVisible}
@@ -30,5 +32,9 @@ class Faculty extends Component {
         )
     }
 }
+
+Faculty.propTypes = {
+    faculty: PropTypes.string,
+};
 
 export default Faculty;

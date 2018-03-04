@@ -8,23 +8,57 @@ import ResultPanel from "./Results/ResultPanel";
 
 class ChooseSubjects extends Component {
     state = {
+        url: '',
+        dataIndex: 0,
         loading: false,
         error: false,
         hasResult: false,
         faculties: [],
     };
 
+    onLoadMore = (index) => {
+        this.setState({
+            dataIndex: index + 10,
+        });
+    };
+
     onSuccess = (formData) => {
         this.setState({
+            url: this.generateUrl(formData),
             hasResult: true,
         })
+    };
+
+    generateUrl = (data) => {
+        const {
+            ucxoEna,
+            archevitiValue,
+            damatebitiValue,
+            swavlebisEna,
+            universiteti,
+            adgilebi,
+            adgilmdebareoba,
+            gadasaxadi,
+        } = data;
+
+        const apiPrefix = archevitiValue === '' && universiteti !== '' ? 'universities' : 'faculties';
+        const facultiesUrl = `http://api-uniguide.herokuapp.com/v1/${apiPrefix}?` +
+            `sagani4=${archevitiValue}&sagani5=${damatebitiValue}&gadasaxadi=${gadasaxadi}&`+
+            `adgilebi=${adgilebi}&adgilmdebareoba=${adgilmdebareoba}&swavlebis_ena=${swavlebisEna}&`+
+            `university=${universiteti}`;
+
+        alert(facultiesUrl);
+
+        return facultiesUrl;
     };
 
     displayPanelContent = () => {
         if (this.state.hasResult) {
             return(
                 <ResultPanel
-                    faculties={this.state.faculties}
+                    url={this.state.url}
+                    index={this.state.dataIndex}
+                    onLoadMore={this.onLoadMore}
                 />
             );
         } else {
