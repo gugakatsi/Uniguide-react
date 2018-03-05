@@ -6,8 +6,11 @@
     font-family: AsGramatikaGeoMtavruli1;
 }
 
-.modal-content {
-    width: 150%
+:local(.modal_content) {
+    width: 150%;
+    background: #fff !important;
+    border-radius: 5px;
+    text-align: center;
 }
 
 .university-item {
@@ -15,7 +18,8 @@
 }
 
 @media(max-width: 800px) {
-    .modal-content {
+    :local(.modal_content) {
         width: 95%;
+        margin-left: 10px;
     }
 }

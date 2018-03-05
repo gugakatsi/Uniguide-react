@@ -1,7 +1,7 @@
 import React, {Component} from 'react';
 import '../../shared.css';
 import '../Picker.css';
-import './InputPicker.css';
+import styles from './InputPicker.css';
 import TextInput from "../../TextInput/TextInput";
 
 class InputPicker extends Component {
@@ -56,8 +56,8 @@ class InputPicker extends Component {
                     role="dialog"
                     aria-labelledby="mySmallModalLabel"
                 >
-                    <div className="modal-dialog modal-sm" role="document">
-                        <div className="modal-content">
+                    <div className="modal-dialog modal-sm" role="document" style={{margin: 'auto'}}>
+                        <div className={styles.modal_content}>
                             <div className="modal-header">
                                 <button
                                     type="button"
