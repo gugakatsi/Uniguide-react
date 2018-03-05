@@ -3,14 +3,18 @@ import FacultyDetails from "../Details/FacultyDetails";
 import Subjects from "../Subject/Subjects";
 import './MainDetails.css';
 
-const MainDetails = ({visible}) => {
+const MainDetails = ({faculty, visible}) => {
     if (visible) {
         return(
             <div>
                 <div className="col-md-12 border-faculty" />
                 <div className="clearfix faculty-card border-clearfix" />
-                <FacultyDetails />
-                <Subjects />
+                <FacultyDetails
+                    faculty={faculty}
+                />
+                <Subjects
+                    subjects={faculty.Sagnebi}
+                />
             </div>
         )
     } else {

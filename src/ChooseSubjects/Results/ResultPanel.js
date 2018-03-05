@@ -36,7 +36,7 @@ class ResultPanel extends Component {
                 <div className="col-md-offset-1 col-md-10" id="faculties" style={{paddingTop: 20}}>
                     {
                         this.state.faculties.map((item, index) => {
-                            return <Faculty key={index} faculty={item.Fakulteti} />;
+                            return <Faculty key={index} faculty={item} />;
                         })
                     }
                 </div>

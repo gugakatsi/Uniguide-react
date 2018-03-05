@@ -19,21 +19,21 @@ const FacultyPanel = ({faculty, onFavoriteClick, onArrowClick, detailsVisible}) 
                     />
                 </div>
                 <div className="col-md-4 col-xs-9 col-sm-4 faculty-name-container-margin">
-                    <p className="search-faculty-name" id="universityName">ივანე ჯავახიშვილის სახემწიფო უნივერსიტეტი</p>
+                    <p className="search-faculty-name" id="universityName">{faculty.Universiteti}</p>
                 </div>
                 <div className="col-md-3 col-xs-12 col-sm-4">
                     <p className="search-faculty-field">ფაკულტეტი</p>
-                    <p className="search-faculty-title" id="faculty">{faculty}</p>
+                    <p className="search-faculty-title" id="faculty">{faculty.Fakulteti}</p>
                 </div>
 
                 <div className="col-md-2 col-xs-6 col-sm-2" style={{marginRight: 10}}>
                     <p className="search-faculty-field">პროგრამა</p>
-                    <p className="search-faculty-title" id="Code">#0010101</p>
+                    <p className="search-faculty-title" id="Code">#{faculty.Programa}</p>
                 </div>
 
                 <div className={"faculty-buttons"}>
                     <FabButton
-                        onClick={() => { onFavoriteClick('0010101') }}
+                        onClick={() => { onFavoriteClick(faculty.Programa) }}
                         color={"#21C8FF"}
                         Icon={"glyphicon glyphicon-heart-empty"}
                     />
@@ -45,6 +45,7 @@ const FacultyPanel = ({faculty, onFavoriteClick, onArrowClick, detailsVisible}) 
                 </div>
 
                 <MainDetails
+                    faculty={faculty}
                     visible={detailsVisible}
                 />
             </div>

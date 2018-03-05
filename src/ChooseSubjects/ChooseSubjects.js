@@ -1,8 +1,7 @@
 import React, { Component } from 'react';
-import './ChooseSubjects.css';
-import SubjectForm from "../components/SubjectForm/SubjectForm";
 import ErrorModal from "../components/modal/ErrorModal";
 import Header from "./Header/Header";
+import SubjectForm from "./SubjectForm/SubjectForm";
 import MainPanel from "./MainPanel";
 import ResultPanel from "./Results/ResultPanel";
 

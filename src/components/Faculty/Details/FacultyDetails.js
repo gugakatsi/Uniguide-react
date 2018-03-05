@@ -2,7 +2,7 @@ import React from 'react';
 import styles from './FacultyDetails.css';
 import DetailItem from "./DetailItem";
 
-const FacultyDetails = () => {
+const FacultyDetails = ({faculty}) => {
         return(
             <div className="col-md-8 details-left" style={{
                 marginLeft: 10,
@@ -13,30 +13,30 @@ const FacultyDetails = () => {
                     <div className="col-md-6">
                         <DetailItem
                             title={"კვალიფიკაცია"}
-                            subtitle={"მეცნიერის ბაკალავრი მათემატიკაში"}
+                            subtitle={faculty.Kvalifikacia}
                         />
                         <DetailItem
                             title={"სწავლების ენა"}
-                            subtitle={"ქართული"}
+                            subtitle={faculty.Swavlebis_ena}
                         />
                         <DetailItem
                             title={"ადგილი"}
-                            subtitle={"100"}
+                            subtitle={faculty.Adgilebi}
                             margin={20}
                         />
                     </div>
                     <div className="col-md-6">
                         <DetailItem
                             title={"აკრედიტაცია/დაფინანსება"}
-                            subtitle={"ფინანსდება"}
+                            subtitle={faculty.Dafinanseba ? "ფინანსდება" : "არ ფინანსდება"}
                         />
                         <DetailItem
                             title={"კრედიტების რაოდენობა"}
-                            subtitle={"240"}
+                            subtitle={faculty.Kreditebi}
                         />
                         <DetailItem
                             title={"გადასახადი"}
-                            subtitle={"2250 ლარი"}
+                            subtitle={faculty.Gadasaxadi + " ლარი"}
                             margin={20}
                         />
                     </div>

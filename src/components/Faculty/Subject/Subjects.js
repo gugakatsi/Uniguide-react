@@ -2,27 +2,47 @@ import React from 'react';
 import SubjectItem from "./SubjectItem";
 import './SubjectItem.css';
 
-const Subjects = () => {
+// TODO
+const subjectMapper = {
+    "Unarebi": "უნარები",
+    "UcxoEna": "უცხო ენა",
+    "Qartuli": "ქართული ენა",
+    "Literatura": "ლიტერატურა",
+    "Matematika": "მათემატიკა",
+    "Istoria": "ისტორია",
+    "Qimia": "ქიმია",
+    "Fizika": "ფიზიკა",
+    "Samoqalaqo": "სამოქალაქო",
+    "Biologia": "ბიოლოგია",
+    "Geografia": "გეოგრაფია",
+    "Xelovneba": "ხელოვნება",
+    "SemoqmedebitiTuri": "სახვითი ხელოვნება"
+};
+
+const Subjects = ({subjects}) => {
     return(
         <div className="col-md-4 details-right" style={{marginLeft: 0}}>
             <p className="search-detail-faculty priority-list-header">
                 საგნების პრიორიტეტები
             </p>
             <div className="priority-list">
-                <SubjectItem />
-                <SubjectItem />
-                <SubjectItem />
-                <SubjectItem />
+                {
+                    Object.keys(subjects).map((key, index) => {
+                        if (subjects[key].Koeficienti > 0) {
+                            return(
+                                <SubjectItem
+                                    index={index}
+                                    key={index}
+                                    title={subjectMapper[key]}
+                                    subjectInfo={subjects[key]}
+                                />
+                            )
+                        }
+                    })
+                }
             </div>
         </div>
     );
-};
-
-const headerStyle = {
-    color: '#00c0ff',
-    fontSize: 10,
-    fontWeight: 'bold',
-    fontFamily: 'AsGramatikaGeoMtavruli1',
 };
 
 export default Subjects;

@@ -34,7 +34,7 @@ class Faculty extends Component {
 }
 
 Faculty.propTypes = {
-    faculty: PropTypes.string,
+    faculty: PropTypes.object,
 };
 
 export default Faculty;
