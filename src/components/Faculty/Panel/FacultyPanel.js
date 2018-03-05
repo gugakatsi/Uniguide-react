@@ -2,6 +2,7 @@ import React from 'react';
 import './FacultyPanel.css';
 import FabButton from "../FabButton/FabButton";
 import MainDetails from "../MainDetails/MainDetails";
+import {Collapse} from "react-bootstrap";
 
 const FacultyPanel = ({faculty, onFavoriteClick, onArrowClick, detailsVisible}) => {
     return(
@@ -44,10 +45,13 @@ const FacultyPanel = ({faculty, onFavoriteClick, onArrowClick, detailsVisible}) 
                     />
                 </div>
 
-                <MainDetails
-                    faculty={faculty}
-                    visible={detailsVisible}
-                />
+                <Collapse in={detailsVisible} timeout={500} appear={true}>
+                    <div>
+                        <MainDetails
+                            faculty={faculty}
+                        />
+                    </div>
+                </Collapse>
             </div>
         </div>
     )

@@ -5,15 +5,15 @@ import BackGroundLayer from "./components/Layer/BackgroundLayer";
 import Router from "./config/Router";
 
 class App extends Component {
-  render() {
-    return (
-      <div className="App">
-          <Navbar currentPath={'/'} />
-          <BackGroundLayer />
-          <Router />
-      </div>
-    );
-  }
+    render() {
+        return (
+          <div className="App">
+              <Navbar currentPath={'/'} />
+              <BackGroundLayer />
+              <Router />
+          </div>
+        );
+    }
 }
 
 export default App;

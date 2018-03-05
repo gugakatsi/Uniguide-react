@@ -1,11 +1,11 @@
 import React, { Component } from 'react';
 import PropTypes from 'prop-types';
 import './SubjectForm.css';
-import DisabledPicker from "./Inputs/DisabledPicker/DisabledPicker";
-import Picker from "./Inputs/Picker/Picker";
-import TextInput from "./Inputs/TextInput/TextInput";
+import DisabledPicker from "../../components/Inputs/DisabledPicker/DisabledPicker";
+import Picker from "../../components/Inputs/Picker/Picker";
+import TextInput from "../../components/Inputs/TextInput/TextInput";
 import SubmitButton from "./SubmitButton";
-import InputPicker from "./Inputs/Picker/InputPicker/InputPicker";
+import InputPicker from "../../components/Inputs/Picker/InputPicker/InputPicker";
 import TopPanel from "../../ChooseSubjects/TopPanel/TopPanel";
 
 class SubjectForm extends Component {
