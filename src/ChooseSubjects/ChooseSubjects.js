@@ -41,7 +41,7 @@ class ChooseSubjects extends Component {
         } = data;
 
         const apiPrefix = archevitiValue === '' && universiteti !== '' ? 'universities' : 'faculties';
-        const facultiesUrl = `http://api-uniguide.herokuapp.com/v1/${apiPrefix}?` +
+        const facultiesUrl = `https://api-uniguide.herokuapp.com/v1/${apiPrefix}?` +
             `sagani4=${archevitiValue}&sagani5=${damatebitiValue}&gadasaxadi=${gadasaxadi}&`+
             `adgilebi=${adgilebi}&adgilmdebareoba=${adgilmdebareoba}&swavlebis_ena=${swavlebisEna}&`+
             `university=${universiteti}`;
