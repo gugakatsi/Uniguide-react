@@ -46,8 +46,6 @@ class ChooseSubjects extends Component {
             `adgilebi=${adgilebi}&adgilmdebareoba=${adgilmdebareoba}&swavlebis_ena=${swavlebisEna}&`+
             `university=${universiteti}`;
 
-        alert(facultiesUrl);
-
         return facultiesUrl;
     };
 
