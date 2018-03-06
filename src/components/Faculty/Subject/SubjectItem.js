@@ -18,16 +18,38 @@ class SubjectItem  extends Component {
         const {index, title, subjectInfo} = this.props;
         return(
             <div className="priority-list-item">
-                <span className="badge pull-left priority-badge" id="badge-counter">{index+1}</span>
-                <span className="text-center list-title" id="priority-title">{title}</span>
+                <span
+                    className="badge pull-left priority-badge"
+                    style={{
+                        backgroundColor: (this.state.visible) ? "#55D1FF" : "#ccc"
+                    }}
+                    id="badge-counter">
+                    {index+1}
+                </span>
+                <span
+                    className="text-center list-title"
+                    style={{
+                        color: (this.state.visible) ? "#55D1FF" : "#ccc"
+                    }}
+                    id="priority-title">
+                    {title}
+                </span>
                 <button
                     onClick={() => { this.onClick(this.state.visible) }}
                     className="pull-right priority-details show_priority_button"
                     value="1">
-                    <span className="glyphicon glyphicon-plus" style={{fontSize: 8}} />
+                    <span
+                        className={
+                            this.state.visible ? "glyphicon glyphicon-remove" : "glyphicon glyphicon-plus"
+                        }
+                        style={{
+                            fontSize: 8,
+                            color: (this.state.visible) ? "red" : "#ccc"
+                        }}
+                    />
                 </button>
 
-                <Collapse in={this.state.visible} timeout={2000} appear={true}>
+                <Collapse in={this.state.visible} timeout={2000}>
                     <div>
                         <SubjectInfo
                             subjectInfo={subjectInfo}

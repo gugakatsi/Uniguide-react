@@ -5,6 +5,7 @@ import PropTypes from 'prop-types';
 class Faculty extends Component {
     state = {
         isDetailsVisible: false,
+        isFavorite: false,
     };
 
     onArrowClick = (visible) => {
@@ -13,19 +14,10 @@ class Faculty extends Component {
         })
     };
 
-    onFavoriteClick = (facultyId) => {
-        localStorage.setItem(facultyId, facultyId);
-    };
-
-    checkFavorite = (facultyId) => {
-        // TODO
-    };
-
     render() {
         return(
             <FacultyPanel
                 faculty={this.props.faculty}
-                onFavoriteClick={this.onFavoriteClick}
                 onArrowClick={this.onArrowClick}
                 detailsVisible={this.state.isDetailsVisible}
             />
