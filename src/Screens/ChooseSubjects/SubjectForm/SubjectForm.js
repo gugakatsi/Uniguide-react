@@ -9,7 +9,6 @@ import InputPicker from "../../../components/Inputs/Picker/InputPicker/InputPick
 import TopPanel from "../TopPanel/TopPanel";
 
 class SubjectForm extends Component {
-
     state = {
         ucxoEna: '',
         archeviti: '',

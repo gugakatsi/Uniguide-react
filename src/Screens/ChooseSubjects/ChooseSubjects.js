@@ -8,6 +8,7 @@ import ResultPanel from "./Results/ResultPanel";
 class ChooseSubjects extends Component {
     state = {
         url: '',
+        countUrl: '',
         dataIndex: 0,
         loading: false,
         error: false,
@@ -24,11 +25,12 @@ class ChooseSubjects extends Component {
     onSuccess = (formData) => {
         this.setState({
             url: this.generateUrl(formData),
+            countUrl: this.generateUrl(formData, true),
             hasResult: true,
         })
     };
 
-    generateUrl = (data) => {
+    generateUrl = (data, count = false) => {
         const {
             ucxoEna,
             archevitiValue,
@@ -40,13 +42,19 @@ class ChooseSubjects extends Component {
             gadasaxadi,
         } = data;
 
-        const apiPrefix = archevitiValue === '' && universiteti !== '' ? 'universities' : 'faculties';
-        const facultiesUrl = `https://api-uniguide.herokuapp.com/v1/${apiPrefix}?` +
+        let apiPrefix;
+        if (count) {
+            apiPrefix = 'count'
+        } else {
+            apiPrefix = archevitiValue === '' && universiteti !== '' ? 'universities' : 'faculties';
+        }
+
+        const url = `https://api-uniguide.herokuapp.com/v1/${apiPrefix}?` +
             `sagani4=${archevitiValue}&sagani5=${damatebitiValue}&gadasaxadi=${gadasaxadi}&`+
             `adgilebi=${adgilebi}&adgilmdebareoba=${adgilmdebareoba}&swavlebis_ena=${swavlebisEna}&`+
             `university=${universiteti}`;
 
-        return facultiesUrl;
+        return url;
     };
 
     displayPanelContent = () => {
@@ -85,6 +93,7 @@ class ChooseSubjects extends Component {
             <div>
                 <Header
                     hasResult={this.state.hasResult}
+                    url={this.state.countUrl}
                 />
                 <MainPanel hasResult={this.state.hasResult} clearForm={this.hideError}>
                     {this.displayPanelContent()}

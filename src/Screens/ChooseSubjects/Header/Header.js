@@ -1,7 +1,8 @@
 import React from 'react';
 import './Header.css';
+import CountHeader from "./CountHeader";
 
-const Header = ({hasResult}) => {
+const Header = ({hasResult, url}) => {
     if (hasResult === false) {
         return(
             <div className="container header">
@@ -15,20 +16,9 @@ const Header = ({hasResult}) => {
         );
     } else {
         return(
-            <div className="container">
-                <div className="row">
-                    <div className="col-md-12">
-                        <p className="search-result"
-                           style={{
-                               fontWeight: 'bold',
-                               fontSize: 16,
-                               marginTop: 30,
-                               paddingLeft: 30,
-                               marginBottom: 5,
-                           }}> სულ ნაპოვნია <span className="underline" ><b>146 ფაკულტეტი</b></span></p>
-                    </div>
-                </div>
-            </div>
+            <CountHeader
+                url={url}
+            />
         );
     }
 };

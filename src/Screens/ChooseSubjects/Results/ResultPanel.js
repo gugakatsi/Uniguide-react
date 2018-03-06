@@ -4,11 +4,15 @@ import Faculty from "../../../components/Faculty/Faculty";
 
 class ResultPanel extends Component {
     state = {
+        isMoreFaculties: true,
         faculties: [],
     };
 
+    // todo
     onDataReceived = (data) => {
+        const isMoreFacultiesAviable = data.length !== 0;
         this.setState({
+            isMoreFaculties: isMoreFacultiesAviable,
             faculties: this.state.faculties.concat(data),
         })
     };
@@ -42,6 +46,7 @@ class ResultPanel extends Component {
                 </div>
                 <div className="col-md-offset-1 col-md-10">
                     <LoadMoreButton
+                        shouldLoadMore={this.state.isMoreFaculties}
                         onClick={() => {this.props.onLoadMore(this.props.index)}}
                     />
                 </div>
