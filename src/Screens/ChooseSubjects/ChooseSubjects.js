@@ -1,5 +1,5 @@
 import React, { Component } from 'react';
-import ErrorModal from "../components/modal/ErrorModal";
+import ErrorModal from "../../components/modal/ErrorModal";
 import Header from "./Header/Header";
 import SubjectForm from "./SubjectForm/SubjectForm";
 import MainPanel from "./MainPanel";

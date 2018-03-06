@@ -40,7 +40,10 @@ const Navbar = ({currentPath}) => {
                         </ul>
                         <ul className="nav navbar-nav navbar-right favorite-ul">
                             <li>
-                                <a className="favourite-cursor">ფავორიტები <span className="badge favourite-badge" >0</span></a>
+                                <a className="favourite-cursor" href={"/favorites"}>
+                                    ფავორიტები
+                                    <span className="badge favourite-badge" >{localStorage.length}</span>
+                                </a>
                             </li>
                         </ul>
                     </div>

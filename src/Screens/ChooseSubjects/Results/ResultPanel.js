@@ -1,6 +1,6 @@
 import React, {Component} from 'react';
 import LoadMoreButton from "./LoadMoreButton";
-import Faculty from "../../components/Faculty/Faculty";
+import Faculty from "../../../components/Faculty/Faculty";
 
 class ResultPanel extends Component {
     state = {

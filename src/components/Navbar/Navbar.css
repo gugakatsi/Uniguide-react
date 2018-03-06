@@ -63,7 +63,6 @@
 }
 
 .favourite-cursor {
-    cursor: url('../../assets/images/do-not-disturb-rounded-sign.png'), auto;
     font-size: 9px !important;
     font-weight: 700;
 }
