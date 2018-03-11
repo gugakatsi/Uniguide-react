@@ -7,7 +7,7 @@ class SearchFaculty extends Component {
         return(
             <div>
                 <SearchHeader
-                    hasResult={false}
+                    hasResult={true}
                 />
             </div>
         )
