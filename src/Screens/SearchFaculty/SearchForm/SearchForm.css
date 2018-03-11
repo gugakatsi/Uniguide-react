@@ -1,0 +1,75 @@
+.compare-faculty {
+    background:#fff;
+    padding: 20px 0 20px 0;
+    margin: 0 !important;
+    border-radius: 5px;
+}
+
+.enter-faculty-code {
+    margin-top: 20px;
+    font-family: AsGramatikaGeoMtavruli1;
+    font-size: 12px;
+    color: #0f0f0f;
+}
+
+.enter-faculty-code-bold {
+    font-weight: 800;
+}
+
+.compare-input-box {
+    width:100%;
+    border-bottom: 1px solid #e1e1e1;
+    height: 40px;
+    margin-bottom: 40px;
+    margin-top: 35px !important;
+}
+
+.compare-input-box button {
+    font-size: 10px;
+    font-weight: bold;
+    margin-top: -10px;
+    width: 20%;
+    float: left;
+    border-radius: 2px;
+    border: none;
+    height: 35px;
+    background: #04c1ff;
+    font-family: AsGramatikaGeoMtavruli1;
+    color:#fff;
+}
+
+.compare-input-box .compare-input {
+    width: 80%;
+    padding-left: 20px;
+    float: left;
+    border: none;
+    outline: none;
+    font-family: AsGramatika;
+    background: url('../../../assets/images/diez.png') no-repeat left;
+    background-size: 12px;
+}
+
+.form-padding {
+    padding-left: 40px;
+    padding-right: 40px;
+}
+
+@media(max-width:992px) {
+    .compare-input-box button {
+        width: 100%;
+        float: left;
+        margin-top: 10px;
+        margin-bottom: 10px;
+    }
+    .compare-input {
+        width: 100%;
+        float: left;
+        border: none;
+    }
+
+    .form-padding {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+}
+
