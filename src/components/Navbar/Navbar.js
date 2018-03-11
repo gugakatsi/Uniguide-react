@@ -31,9 +31,9 @@ const Navbar = ({currentPath}) => {
                             </li>
                             <li>
                                 <a href="/search" style={{
-                                    fontWeight: `${currentPath === '/score' ? '1000' : ''}`
+                                    fontWeight: `${currentPath === '/search' ? '1000' : ''}`
                                 }}>
-                                    <span className={`${currentPath === '/score' ? 'marked' : ''}`}/>
+                                    <span className={`${currentPath === '/search' ? 'marked' : ''}`}/>
                                     შეადარე ქულები
                                 </a>
                             </li>

@@ -8,7 +8,7 @@ class App extends Component {
     render() {
         return (
           <div className="App">
-              <Navbar currentPath={'/'} />
+              <Navbar currentPath={window.location.pathname} />
               <BackGroundLayer />
               <Router />
           </div>
