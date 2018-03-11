@@ -1,4 +1,5 @@
 import React, {Component} from 'react';
+import PropTypes from 'prop-types';
 import './SearchForm.css';
 
 class SearchForm extends Component {
@@ -16,9 +17,9 @@ class SearchForm extends Component {
         const {programa} = this.state;
         if (programa !== '') {
             if (programa.length < 7 || programa.length > 7) {
-                // onError
+                this.props.onError();
             } else {
-                // onSuccess
+                this.props.onSuccess();
             }
         }
     };
@@ -61,7 +62,8 @@ class SearchForm extends Component {
 }
 
 SearchForm.propTypes = {
-
+    onError: PropTypes.func,
+    onSuccess: PropTypes.func,
 };
 
 export default SearchForm;
