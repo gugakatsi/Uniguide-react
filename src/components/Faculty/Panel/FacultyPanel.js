@@ -27,7 +27,7 @@ class FacultyPanel extends Component {
         const {faculty, onArrowClick, detailsVisible} = this.props;
         return(
             <div id="facultyItem">
-                <div className="row search-faculty">
+                <div className="row search-faculty" style={{backgroundColor: '#fff'}}>
                     <div className="col-md-2 col-xs-3 col-sm-1">
                         <img
                             src="https://test-uniguide.herokuapp.com/images/tsu.png"

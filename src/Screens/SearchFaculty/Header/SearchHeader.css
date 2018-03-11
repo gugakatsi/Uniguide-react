@@ -1,0 +1,26 @@
+.compare-title {
+    color: #fff;
+    font-family: AsGramatikaGeoMtavruli1;
+    font-size: 30px;
+    font-weight: bold;
+    margin-top: 140px;
+    margin-bottom: 20px;
+}
+
+.compare-description {
+    color:#fff;
+    font-size: 16px;
+    font-family: AsGramatikaGeoMtavruli1;
+    font-weight: bold;
+    margin-bottom: 50px;
+}
+
+.compare-padding {
+    padding-left: 40px;
+}
+
+@media(max-width:992px) {
+    .compare-padding {
+        padding-left: 20px !important;
+    }
+}

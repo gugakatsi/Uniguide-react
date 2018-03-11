@@ -1,10 +1,15 @@
 import React, { Component } from 'react';
 import './SearchFaculty.css';
+import SearchHeader from "./Header/SearchHeader";
 
 class SearchFaculty extends Component {
     render() {
         return(
-            <h1> Hello Search </h1>
+            <div>
+                <SearchHeader
+                    hasResult={false}
+                />
+            </div>
         )
     }
 }

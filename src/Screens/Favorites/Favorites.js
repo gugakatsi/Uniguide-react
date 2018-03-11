@@ -3,12 +3,12 @@ import Faculty from "../../components/Faculty/Faculty";
 
 const Favorites = () => {
     return(
-        <div className="row">
+        <div className="row search-faculties" style={{paddingLeft: 30,paddingRight: 30, backgroundColor: 'transparent'}}>
             <div className="col-md-offset-1 col-md-10">
                 {
                     Object.keys(localStorage).map((key, index) => {
                         return(
-                            <div style={{backgroundColor: '#fff'}}>
+                            <div>
                                 <Faculty
                                     key={index}
                                     faculty={JSON.parse(localStorage.getItem(key))}
