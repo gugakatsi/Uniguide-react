@@ -1,0 +1,12 @@
+.favorites-list {
+    padding-left: 30px;
+    padding-right: 30px;
+    background-color: transparent;
+}
+
+@media(max-width:500px) {
+    .favorites-list {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+}

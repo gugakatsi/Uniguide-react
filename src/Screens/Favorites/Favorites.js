@@ -1,9 +1,10 @@
 import React from 'react';
+import './Favorites.css';
 import Faculty from "../../components/Faculty/Faculty";
 
 const Favorites = () => {
     return(
-        <div className="row search-faculties" style={{paddingLeft: 30,paddingRight: 30, backgroundColor: 'transparent'}}>
+        <div className="row search-faculties favorites-list">
             <div className="col-md-offset-1 col-md-10">
                 {
                     Object.keys(localStorage).map((key, index) => {
