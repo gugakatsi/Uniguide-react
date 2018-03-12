@@ -7,6 +7,7 @@ import {Collapse} from "react-bootstrap";
 class FacultyPanel extends Component {
     state = {
         isFavorite: false,
+
     };
 
     onFavoriteClick = (faculty) => {
@@ -30,7 +31,9 @@ class FacultyPanel extends Component {
                 <div className="row search-faculty" style={{backgroundColor: '#fff'}}>
                     <div className="col-md-2 col-xs-3 col-sm-1">
                         <img
-                            src="https://test-uniguide.herokuapp.com/images/tsu.png"
+                            src={
+                                require('../../../assets/images/universities/'+faculty.uni_logo)
+                            }
                             id="logo"
                             style={{
                                 width: 40,
