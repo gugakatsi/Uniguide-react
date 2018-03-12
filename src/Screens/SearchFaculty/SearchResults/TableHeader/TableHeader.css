@@ -1,0 +1,36 @@
+.table-header {
+    background: #f7f7f7;
+    border-radius: 5px 5px 0 0;
+    padding: 10px 0;
+}
+
+.table-scores {
+    padding-left: 40px;
+    padding-right: 40px;
+}
+
+.result-bar-fields {
+    margin-top: 15px;
+    margin-bottom: 10px;
+    color: #3c3c3c;
+    font-family: AsGramatikaGeoMtavruli1;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+.compare-faculty {
+    background: #fff;
+    margin:0 !important;
+    border-radius: 5px;
+    padding: 20px 0;
+}
+
+@media(max-width:992px) {
+    .result-bar-fields {
+        text-align: center;
+    }
+    .table-scores {
+        padding-left: 25px;
+        padding-right: 22px;
+    }
+}

@@ -51,6 +51,7 @@
     background-color: #fff !important;
     color:#00c0ff !important;
     margin-top: -2px;
+    margin-left: 5px;
     height: 15px;
     width: 15px;
     font-size: 9px;
@@ -144,8 +145,8 @@
         padding-right: 10px !important;
     }
 
-    .navbar-right{
-        clear:both;
+    .navbar-right {
+        clear: both;
         display: inline-block;
         float: none;
         vertical-align: bottom !important;

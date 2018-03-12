@@ -1,0 +1,20 @@
+.result-bar{
+    margin-top:20px;
+}
+
+.result-bar > .row {
+    background:#fff;
+    border-radius: 5px;
+}
+
+.result-bar-fields{
+    margin-top:20px;
+    margin-bottom: 10px;
+    color:#7c7c7c;
+    font-family: AsGramatikaGeoMtavruli1;
+}
+
+.result-bar-data{
+    color:#7c7c7c;
+    font-family: AsGramatikaGeoMtavruli1;
+}

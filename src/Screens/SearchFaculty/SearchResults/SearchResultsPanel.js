@@ -3,10 +3,12 @@ import PropTypes from 'prop-types';
 import './SearchResultsPanel.css';
 import FacultyPanel from "../../../components/Faculty/Panel/FacultyPanel";
 import Faculty from "../../../components/Faculty/Faculty";
+import TableHeader from "./TableHeader/TableHeader";
+import ScoreRow from "./ScoreRow/ScoreRow";
 
 class SearchResultsPanel extends Component {
     state = {
-        faculty: {},
+        faculty: undefined,
         scores: [],
         loading: true,
     };
@@ -18,11 +20,31 @@ class SearchResultsPanel extends Component {
         })
     };
 
+    handleFacultyData = (data) => {
+        this.setState({
+            faculty: data,
+        })
+    };
+
+    handleError = (error) => {
+        this.setState({
+            loading: false,
+        });
+        this.props.onError();
+    };
+
     componentDidMount() {
-        fetch(this.props.url)
-            .then(response => response.json())
-            .then(data => this.handleData(data))
-            .catch(error => alert(error))
+        Promise.all([
+            fetch(this.props.scoreUrl)
+                .then(response => response.json()),
+            fetch(this.props.facultyUrl)
+                .then(response => response.json())
+        ]).then(responses => {
+            this.handleData(responses[0]);
+            this.handleFacultyData(responses[1]);
+        }).catch(error => {
+            this.handleError(error)
+        });
     }
 
     render() {
@@ -31,17 +53,23 @@ class SearchResultsPanel extends Component {
         } else {
             return(
                 <div>
-                    <div className="container">
-                        <Faculty
-                            faculty={this.state.faculty}
-                        />
+                    <div className="container faculty-container">
+                        {
+                            this.state.faculty === undefined
+                                ?
+                                null
+                                :
+                                <Faculty
+                                    faculty={this.state.faculty}
+                                />
+                        }
                     </div>
                     <div>
-                        {
-                            this.state.scores.map((score) => {
-
-                            })
-                        }
+                        <div>
+                            <TableHeader
+                                scores={this.state.scores}
+                            />
+                        </div>
                     </div>
                 </div>
             );
@@ -50,7 +78,8 @@ class SearchResultsPanel extends Component {
 }
 
 SearchResultsPanel.propTypes = {
-    url: PropTypes.string,
+    scoreUrl: PropTypes.string,
+    facultyUrl: PropTypes.string,
     onError: PropTypes.func,
 };
 

@@ -19,7 +19,7 @@ class SearchForm extends Component {
             if (programa.length < 7 || programa.length > 7) {
                 this.props.onError();
             } else {
-                this.props.onSuccess();
+                this.props.onSuccess(programa);
             }
         }
     };
