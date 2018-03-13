@@ -27,8 +27,9 @@ const Subjects = ({subjects}) => {
             </p>
             <div className="priority-list">
                 {
-                    Object.keys(subjects).map((key, index) => {
-                        if (subjects[key].Koeficienti > 0) {
+                    Object.keys(subjects)
+                        .filter(key => subjects[key].Koeficienti > 0)
+                        .map((key, index) => {
                             return(
                                 <SubjectItem
                                     index={index}
@@ -37,7 +38,6 @@ const Subjects = ({subjects}) => {
                                     subjectInfo={subjects[key]}
                                 />
                             )
-                        }
                     })
                 }
             </div>

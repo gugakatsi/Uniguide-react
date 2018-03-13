@@ -39,28 +39,18 @@ class SearchFaculty extends Component {
 
         if (hasResult) {
             return(
-                <div>
-                    <SearchHeader
-                        hasResult={true}
-                    />
-                    <SearchResultsPanel
-                        onError={this.showEmptyError}
-                        scoreUrl={scoreUrl}
-                        facultyUrl={facultyUrl}
-                    />
-                </div>
+                <SearchResultsPanel
+                    onError={this.showEmptyError}
+                    scoreUrl={scoreUrl}
+                    facultyUrl={facultyUrl}
+                />
             )
         } else {
             return(
-                <div>
-                    <SearchHeader
-                        hasResult={false}
-                    />
-                    <SearchForm
-                        onSuccess={this.generateUrl}
-                        onError={this.showIdError}
-                    />
-                </div>
+                <SearchForm
+                    onSuccess={this.generateUrl}
+                    onError={this.showIdError}
+                />
             )
         }
     };
@@ -69,7 +59,6 @@ class SearchFaculty extends Component {
     /*
         Modal stuff
      */
-
     showIdError = () => {
         this.setState({
             errorMessage: facultyIdError,
@@ -77,10 +66,11 @@ class SearchFaculty extends Component {
         });
     };
 
-    showEmptyError = () => {
+    showEmptyError = (facultyExists) => {
         this.setState({
             errorMessage: facultyEmptyError,
             errorVisible: true,
+            hasResult: facultyExists,
         });
     };
 
@@ -93,12 +83,20 @@ class SearchFaculty extends Component {
     render() {
         return(
             <div>
+                <SearchHeader
+                    hasResult={this.state.hasResult}
+                    onClick={() => {
+                        this.setState({
+                            hasResult: false,
+                        })
+                    }}
+                />
                 {
                     this.displayContent()
                 }
                 <ErrorModal
-                    visible={this.state.closeError}
-                    onClose={this.onErrorClose}
+                    visible={this.state.errorVisible}
+                    onClose={this.closeError}
                     problemTitle={"დაფიქსირდა შეცდომა"}
                     problemContent={this.state.errorMessage}
                 />

@@ -95,7 +95,15 @@ class ChooseSubjects extends Component {
                     hasResult={this.state.hasResult}
                     url={this.state.countUrl}
                 />
-                <MainPanel hasResult={this.state.hasResult} clearForm={this.hideError}>
+                <MainPanel
+                    hasResult={this.state.hasResult}
+                    clearForm={this.hideError}
+                    removeClick={() => {
+                        this.setState({
+                            hasResult: false,
+                        });
+                    }}
+                >
                     {this.displayPanelContent()}
                 </MainPanel>
                 {/* modals */}

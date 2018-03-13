@@ -1,36 +1,50 @@
 import React, {Component} from 'react';
 import PropTypes from 'prop-types';
 import './SearchResultsPanel.css';
-import FacultyPanel from "../../../components/Faculty/Panel/FacultyPanel";
 import Faculty from "../../../components/Faculty/Faculty";
 import TableHeader from "./TableHeader/TableHeader";
-import ScoreRow from "./ScoreRow/ScoreRow";
+import LoadingIndicator from "../../../components/LoadingIndicator/LoadingIndicator";
 
 class SearchResultsPanel extends Component {
     state = {
         faculty: undefined,
         scores: [],
         loading: true,
+        scoresEmpty: false,
     };
 
-    handleData = (data) => {
-        this.setState({
-            loading: false,
-            scores: data,
-        })
+    handleData = (responses) => {
+        if (responses[1] == null) {
+            this.props.onError(false)
+        } else {
+            this.handleFacultyData(responses[1]);
+            this.handleScoreData(responses[0]);
+        }
+    };
+
+    handleScoreData = (data) => {
+        if (data.length === 0) {
+            this.setState({
+                loading: false,
+                scoresEmpty: true,
+            })
+        } else {
+            this.setState({
+                loading: false,
+                scores: data,
+            })
+        }
     };
 
     handleFacultyData = (data) => {
         this.setState({
+            loading: false,
             faculty: data,
         })
     };
 
     handleError = (error) => {
-        this.setState({
-            loading: false,
-        });
-        this.props.onError();
+        this.props.onError(false);
     };
 
     componentDidMount() {
@@ -40,8 +54,7 @@ class SearchResultsPanel extends Component {
             fetch(this.props.facultyUrl)
                 .then(response => response.json())
         ]).then(responses => {
-            this.handleData(responses[0]);
-            this.handleFacultyData(responses[1]);
+            this.handleData(responses);
         }).catch(error => {
             this.handleError(error)
         });
@@ -49,7 +62,11 @@ class SearchResultsPanel extends Component {
 
     render() {
         if (this.state.loading) {
-            return <h1> Loading... </h1>
+            return(
+                <div style={{marginTop: 50}}>
+                    <LoadingIndicator />
+                </div>
+            )
         } else {
             return(
                 <div>
@@ -66,9 +83,17 @@ class SearchResultsPanel extends Component {
                     </div>
                     <div>
                         <div>
-                            <TableHeader
-                                scores={this.state.scores}
-                            />
+                            {
+                                this.state.scoresEmpty
+                                    ?
+                                    <h1>
+                                        ფაკულტეტისთვის ქულები ვერ მოიძებნა
+                                    </h1>
+                                    :
+                                    <TableHeader
+                                        scores={this.state.scores}
+                                    />
+                            }
                         </div>
                     </div>
                 </div>

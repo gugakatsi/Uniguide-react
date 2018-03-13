@@ -1,7 +1,7 @@
 import React from 'react';
 import './SearchHeader.css';
 
-const SearchHeader = ({hasResult}) => {
+const SearchHeader = ({hasResult, onClick}) => {
     if (hasResult) {
         return(
             <div className="container header" id="header-result">
@@ -15,7 +15,7 @@ const SearchHeader = ({hasResult}) => {
                         </p>
                     </div>
                     <div className="col-md-4 col-sm-12 col-xs-12">
-                        <a className="search-other">
+                        <a className="search-other" onClick={onClick}>
                             <span className="glyphicon glyphicon-search"
                                 style={{
                                     paddingTop: 2,

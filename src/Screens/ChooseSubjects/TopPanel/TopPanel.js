@@ -2,7 +2,7 @@ import React from 'react';
 import './TopPanel.css';
 
 // TODO
-const TopPanel = ({clearForm, hasResult, func, func1}) => {
+const TopPanel = ({clearForm, hasResult, filterClick, removeClick}) => {
     if (hasResult === false) {
         return(
             <div className="row filters border-filter-top">
@@ -21,7 +21,9 @@ const TopPanel = ({clearForm, hasResult, func, func1}) => {
         return(
             <div className="row filters search-top padding-filter" id="filter-menu-top">
                 <div className="col-md-offset-1 col-md-4 col-sm-12 col-xs-12">
-                    <button className="result-show-filter show-filter-button-margin" id="show-filter">
+                    <button
+                        className="result-show-filter show-filter-button-margin"
+                    >
                         <span
                             className="glyphicon glyphicon-align-center filter-icon"
                             style={{
@@ -29,13 +31,21 @@ const TopPanel = ({clearForm, hasResult, func, func1}) => {
                                 marginRight: 15,
                             }}
                         />
-                        <span className="show-filter-text" style={{
-                            color: 'rgb(68, 68, 68)',
-                        }}>ფილტრის ჩვენება</span>
+                        <span className="show-filter-text" style={{color: 'rgb(68, 68, 68)',}}>
+                            ფილტრის ჩვენება
+                        </span>
                     </button>
                 </div>
                 <div className="col-md-6 col-sm-12 col-xs-12">
-                    <a href="/" className="clear-result result-show-filter clean-data"><span className="glyphicon glyphicon-trash"/> მონაცემების გასუფთავება</a>
+                    <a
+                        className="clear-result result-show-filter clean-data"
+                        onClick={() =>{
+                            removeClick()
+                        }}
+                    >
+                        <span className="glyphicon glyphicon-trash"/>
+                        მონაცემების გასუფთავება
+                    </a>
                 </div>
             </div>
         );

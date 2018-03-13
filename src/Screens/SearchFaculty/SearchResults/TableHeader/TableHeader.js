@@ -5,7 +5,7 @@ import ScoreRow from "../ScoreRow/ScoreRow";
 const TableHeader = ({scores}) => {
     return(
         <div className="container result-bar table-scores">
-            <div className="row compare-faculty table-header">
+            <div className="row compare-faculty table-header compare-border-null">
                 <div className="col-md-offset-1 col-md-2 result-bar-fields">
                     <p>ქართული</p>
                 </div>
@@ -23,7 +23,7 @@ const TableHeader = ({scores}) => {
                 </div>
             </div>
             <div
-                className="row results compare-faculty"
+                className="row results compare-faculty compare-border-null"
                 id="result-bar-items"
             >
                 {
