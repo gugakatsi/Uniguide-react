@@ -3,6 +3,7 @@ import '../../shared.css';
 import '../Picker.css';
 import styles from './InputPicker.css';
 import TextInput from "../../TextInput/TextInput";
+import LoadingIndicator from "../../../LoadingIndicator/LoadingIndicator";
 
 class InputPicker extends Component {
     state = {
@@ -79,18 +80,24 @@ class InputPicker extends Component {
                                 />
                                 <div className="modal-list modal-list-university">
                                     {
-                                        universities.map((item, index) => {
-                                            return (
-                                                <a key={index}
-                                                   className="modal-list-item"
-                                                   style={{paddingBottom: 10}}
-                                                   data-dismiss="modal"
-                                                   value="language"
-                                                   onClick={() => { this.onItemClick(item) }}>
-                                                    {item}
-                                                </a>
-                                            );
-                                        })
+                                        universities.length === 0
+                                            ?
+                                            <LoadingIndicator
+                                                size={30}
+                                            />
+                                            :
+                                            universities.map((item, index) => {
+                                                return (
+                                                    <a key={index}
+                                                       className="modal-list-item"
+                                                       style={{paddingBottom: 10}}
+                                                       data-dismiss="modal"
+                                                       value="language"
+                                                       onClick={() => { this.onItemClick(item) }}>
+                                                        {item}
+                                                    </a>
+                                                );
+                                            })
                                     }
                                 </div>
                             </div>

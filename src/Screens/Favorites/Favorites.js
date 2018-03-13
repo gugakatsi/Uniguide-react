@@ -8,7 +8,9 @@ class Favorites extends Component {
             <div className="row search-faculties favorites-list">
                 <div className="col-md-offset-1 col-md-10">
                     {
-                        Object.keys(localStorage).map((key, index) => {
+                        Object.keys(localStorage)
+                            .filter((key) => key !== "SubjectForm")
+                            .map((key, index) => {
                             return(
                                 <div>
                                     <Faculty

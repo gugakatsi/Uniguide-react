@@ -2,14 +2,20 @@ import React from 'react';
 import PropTypes from 'prop-types';
 import './LoadingIndicator.css';
 
-const LoadingIndicator = () => {
+const LoadingIndicator = ({size}) => {
     return(
-        <div className="donut"/>
+        <div
+            className="donut"
+            style={{
+                height: size,
+                width: size,
+            }}
+        />
     )
 };
 
 LoadingIndicator.defaultProps = {
-
+    size: 60,
 };
 
 LoadingIndicator.propTypes = {

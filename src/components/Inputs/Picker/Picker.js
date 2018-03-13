@@ -2,6 +2,7 @@ import React, { Component } from 'react';
 import './Picker.css';
 import '../shared.css';
 import PropTypes from 'prop-types';
+import LoadingIndicator from "../../LoadingIndicator/LoadingIndicator";
 
 class Picker extends Component {
 
@@ -48,29 +49,35 @@ class Picker extends Component {
                             <div className="modal-body">
                                 <div className="modal-list">
                                     {
-                                        this.props.valueArray.map((item, index) => {
-                                            if (this.props.isMapped) {
-                                                return (
-                                                    <a key={index}
-                                                       className="modal-list-item"
-                                                       data-dismiss="modal"
-                                                       value="language"
-                                                       onClick={() => { this.onItemClick(item) }}>
-                                                        {item.name}
-                                                    </a>
-                                                );
-                                            } else {
-                                                return (
-                                                    <a key={index}
-                                                       className="modal-list-item"
-                                                       data-dismiss="modal"
-                                                       value="language"
-                                                       onClick={() => { this.onItemClick(item) }}>
-                                                        {item}
-                                                    </a>
-                                                );
-                                            }
-                                        })
+                                        this.props.valueArray.length === 0
+                                            ?
+                                            <LoadingIndicator
+                                                size={30}
+                                            />
+                                            :
+                                            this.props.valueArray.map((item, index) => {
+                                                if (this.props.isMapped) {
+                                                    return (
+                                                        <a key={index}
+                                                           className="modal-list-item"
+                                                           data-dismiss="modal"
+                                                           value="language"
+                                                           onClick={() => { this.onItemClick(item) }}>
+                                                            {item.name}
+                                                        </a>
+                                                    );
+                                                } else {
+                                                    return (
+                                                        <a key={index}
+                                                           className="modal-list-item"
+                                                           data-dismiss="modal"
+                                                           value="language"
+                                                           onClick={() => { this.onItemClick(item) }}>
+                                                            {item}
+                                                        </a>
+                                                    );
+                                                }
+                                            })
                                     }
                                 </div>
                             </div>
