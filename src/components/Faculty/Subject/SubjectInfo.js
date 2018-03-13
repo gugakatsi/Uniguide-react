@@ -13,7 +13,7 @@ const SubjectInfo = ({subjectInfo}) => {
             </div>
             <div className="col-md-6 col-xs-6 col-sm-6">
                 <SubjectInfoItem
-                    title={"ქვოტა"}
+                    title={"ქვოტა(ადგილი)"}
                     subtitle={subjectInfo.Qvota}
                 />
             </div>
