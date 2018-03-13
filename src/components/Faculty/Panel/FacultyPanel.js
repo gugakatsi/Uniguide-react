@@ -59,12 +59,14 @@ class FacultyPanel extends Component {
                         <FabButton
                             onClick={() => {this.onFavoriteClick(faculty)}}
                             color={"#21C8FF"}
-                            Icon={this.isFavorite(faculty.Programa) ? "glyphicon-heart" : "glyphicon-heart-empty"}
+                            size={10}
+                            Icon={this.isFavorite(faculty.Programa) ? "favorite" : "favorite_border"}
                         />
                         <FabButton
                             onClick={() => { onArrowClick(detailsVisible) }}
-                            color={"#21C8FF"}
-                            Icon={"glyphicon-menu-down"}
+                            color={detailsVisible ? 'red' : "#21C8FF"}
+                            size={detailsVisible ? 13: 17}
+                            Icon={detailsVisible ? "close" : "keyboard_arrow_down"}
                         />
                     </div>
 

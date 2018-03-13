@@ -11,8 +11,13 @@
     margin-top: 5px;
 }
 
+.google-icon {
+    margin-top: auto !important;
+    margin-bottom: auto !important;
+    display: inline-block !important;
+    margin: 10px auto !important;
+}
+
 .result-details span {
-    display: inline-block;
-    margin: 10px auto;
     font-size: 10px;
 }

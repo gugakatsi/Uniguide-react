@@ -1,7 +1,7 @@
 import React from 'react';
 import './FabButton.css';
 
-const FabButton = ({onClick, Icon, color}) => {
+const FabButton = ({onClick, Icon, color, size}) => {
     return(
         <div className="col-md-1 col-xs-6 col-sm-1" style={{marginRight: -20}}>
             <button
@@ -10,7 +10,9 @@ const FabButton = ({onClick, Icon, color}) => {
                 style={{
                     backgroundColor: color,
                 }}>
-                <span className={"glyphicon "+Icon} />
+                <i className="material-icons google-icon" style={{fontSize: size}}>
+                    {Icon}
+                </i>
             </button>
         </div>
     );
