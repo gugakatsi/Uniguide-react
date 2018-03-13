@@ -3,10 +3,14 @@ import TopPanel from "./TopPanel/TopPanel";
 
 class MainPanel extends Component {
     render() {
-        const {clearForm, hasResult} = this.props;
+        const {filterClick, removeClick, hasResult} = this.props;
         return(
             <div className="container filter-space">
-                <TopPanel clearForm={clearForm} hasResult={hasResult} />
+                <TopPanel
+                    removeClick={removeClick}
+                    filterClick={filterClick}
+                    hasResult={hasResult}
+                />
                 {this.props.children}
             </div>
         );

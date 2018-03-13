@@ -56,7 +56,16 @@
 .white {
     margin-top:10px;
     margin-bottom: 10px;
-    background: #fff!important;
+    background: #fff;
+}
+
+.not-white {
+    background: #F7F7F7 !important;
+}
+
+.not-white-padding {
+    background: #F7F7F7 !important;
+    padding-bottom: 25px !important;
 }
 
 .top-padding {

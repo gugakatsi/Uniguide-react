@@ -13,6 +13,7 @@ class ChooseSubjects extends Component {
         loading: false,
         error: false,
         hasResult: false,
+        formVisible: true,
         faculties: [],
     };
 
@@ -27,6 +28,7 @@ class ChooseSubjects extends Component {
             url: this.generateUrl(formData),
             countUrl: this.generateUrl(formData, true),
             hasResult: true,
+            formVisible: false,
         })
     };
 
@@ -66,13 +68,6 @@ class ChooseSubjects extends Component {
                     onLoadMore={this.onLoadMore}
                 />
             );
-        } else {
-            return(
-                <SubjectForm
-                    onError={this.showFormError}
-                    onSuccess={this.onSuccess}
-                />
-            );
         }
     };
 
@@ -97,14 +92,27 @@ class ChooseSubjects extends Component {
                 />
                 <MainPanel
                     hasResult={this.state.hasResult}
-                    clearForm={this.hideError}
                     removeClick={() => {
                         this.setState({
                             hasResult: false,
-                        });
+                            formVisible: true,
+                        })
+                    }}
+                    filterClick={() => {
+                        this.setState(prevState => ({
+                            formVisible: !prevState.formVisible,
+                        }));
                     }}
                 >
-                    {this.displayPanelContent()}
+                    <SubjectForm
+                        hasResult={this.state.hasResult}
+                        visible={this.state.formVisible}
+                        onError={this.showFormError}
+                        onSuccess={this.onSuccess}
+                    />
+                    {
+                        this.displayPanelContent()
+                    }
                 </MainPanel>
                 {/* modals */}
                 <ErrorModal
