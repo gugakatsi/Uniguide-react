@@ -32,7 +32,7 @@ class FacultyPanel extends Component {
                     <div className="col-md-2 col-xs-3 col-sm-1">
                         <img
                             src={
-                                require('../../../assets/images/universities/'+faculty.uni_logo)
+                                require(`../../../assets/images/universities/${faculty.uni_logo}`)
                             }
                             id="logo"
                             style={{

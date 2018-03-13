@@ -1,26 +1,28 @@
-import React from 'react';
+import React, {Component} from 'react';
 import './Favorites.css';
 import Faculty from "../../components/Faculty/Faculty";
 
-const Favorites = () => {
-    return(
-        <div className="row search-faculties favorites-list">
-            <div className="col-md-offset-1 col-md-10">
-                {
-                    Object.keys(localStorage).map((key, index) => {
-                        return(
-                            <div>
-                                <Faculty
-                                    key={index}
-                                    faculty={JSON.parse(localStorage.getItem(key))}
-                                />
-                            </div>
-                        )
-                    })
-                }
+class Favorites extends Component {
+    render() {
+        return(
+            <div className="row search-faculties favorites-list">
+                <div className="col-md-offset-1 col-md-10">
+                    {
+                        Object.keys(localStorage).map((key, index) => {
+                            return(
+                                <div>
+                                    <Faculty
+                                        key={index}
+                                        faculty={JSON.parse(localStorage.getItem(key))}
+                                    />
+                                </div>
+                            )
+                        })
+                    }
+                </div>
             </div>
-        </div>
-    );
-};
+        );
+    }
+}
 
 export default Favorites;
