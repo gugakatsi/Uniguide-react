@@ -76,16 +76,26 @@ class SubjectForm extends Component {
     };
 
     onFormDataReceived = (data) => {
+        localStorage.setItem("SubjectForm", JSON.stringify(data[0]));
+        this.setFormData(data[0])
+    };
+
+    setFormData = (data) => {
         this.setState({
-            formData: data[0],
+            formData: data,
         });
     };
 
-    componentDidMount() {
-        fetch('https://api-uniguide.herokuapp.com/v1/assets/form')
-            .then(response => response.json())
-            .then(data => this.onFormDataReceived(data))
-            .catch(error => alert(error))
+    async componentDidMount() {
+        if (localStorage.getItem("SubjectForm") === null) {
+            fetch('https://api-uniguide.herokuapp.com/v1/assets/form')
+                .then(response => response.json())
+                .then(data => this.onFormDataReceived(data))
+                .catch(error => console.log('server', error))
+        } else {
+            const form = await localStorage.getItem("SubjectForm");
+            this.setFormData(JSON.parse(form));
+        }
     };
 
     render() {
