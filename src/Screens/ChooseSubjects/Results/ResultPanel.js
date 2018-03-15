@@ -1,17 +1,20 @@
 import React, {Component} from 'react';
 import LoadMoreButton from "./LoadMoreButton";
 import Faculty from "../../../components/Faculty/Faculty";
+import LoadingIndicator from "../../../components/LoadingIndicator/LoadingIndicator";
 
 class ResultPanel extends Component {
     state = {
         isMoreFaculties: true,
         faculties: [],
+        loading: true,
     };
 
     // todo
     onDataReceived = (data) => {
         const isMoreFacultiesAviable = data.length !== 0;
         this.setState({
+            loading: false,
             isMoreFaculties: isMoreFacultiesAviable,
             faculties: this.state.faculties.concat(data),
         })
@@ -39,6 +42,12 @@ class ResultPanel extends Component {
             <div className="row filters search-faculties" style={{backgroundColor: '#fff'}}>
                 <div className="col-md-offset-1 col-md-10" id="faculties" style={{paddingTop: 20}}>
                     {
+                        this.state.loading
+                        ?
+                        <LoadingIndicator
+                            size={50}
+                        />
+                        :
                         this.state.faculties.map((item, index) => {
                             return <Faculty key={index} faculty={item} />;
                         })

@@ -6,7 +6,7 @@ const TableHeader = ({scores}) => {
     return(
         <div className="container result-bar table-scores">
             <div className="row compare-faculty table-header compare-border-null">
-                <div className="col-md-offset-1 col-md-2 result-bar-fields">
+                <div className="col-md-2 result-bar-fields">
                     <p>ქართული</p>
                 </div>
                 <div className="col-md-2 result-bar-fields">
@@ -20,6 +20,9 @@ const TableHeader = ({scores}) => {
                 </div>
                 <div className="col-md-2 result-bar-fields">
                     <p>საკონკურსო</p>
+                </div>
+                <div className="col-md-2 result-bar-fields">
+                    <p>გრანტი % </p>
                 </div>
             </div>
             <div
