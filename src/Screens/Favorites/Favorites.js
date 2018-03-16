@@ -10,6 +10,7 @@ class Favorites extends Component {
                     {
                         Object.keys(localStorage)
                             .filter((key) => key !== "SubjectForm" && key !== "Visited")
+                            .filter((key) => key.length === 7)
                             .map((key, index) => {
                             return(
                                 <div>
