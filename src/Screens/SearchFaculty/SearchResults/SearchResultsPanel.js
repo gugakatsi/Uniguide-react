@@ -23,7 +23,6 @@ class SearchResultsPanel extends Component {
     };
 
     handleScoreData = (data) => {
-        alert(data);
         if (data.length === 0) {
             this.setState({
                 loading: false,
