@@ -18,6 +18,7 @@ class Faculty extends Component {
         return(
             <FacultyPanel
                 faculty={this.props.faculty}
+                isRemovable={this.props.isRemovable}
                 onArrowClick={this.onArrowClick}
                 detailsVisible={this.state.isDetailsVisible}
             />
@@ -27,6 +28,7 @@ class Faculty extends Component {
 
 Faculty.propTypes = {
     faculty: PropTypes.object,
+    isRemovable: PropTypes.bool,
 };
 
 export default Faculty;

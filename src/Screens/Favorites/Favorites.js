@@ -17,6 +17,7 @@ class Favorites extends Component {
                                     <Faculty
                                         key={index}
                                         faculty={JSON.parse(localStorage.getItem(key))}
+                                        isRemovable={true}
                                     />
                                 </div>
                             )

@@ -7,13 +7,16 @@ import {Collapse} from "react-bootstrap";
 class FacultyPanel extends Component {
     state = {
         isFavorite: false,
-
+        display: 'block',
     };
 
-    onFavoriteClick = (faculty) => {
+    onFavoriteClick = (faculty, isRemovable) => {
         if (this.isFavorite(faculty.Programa)) {
             localStorage.removeItem(faculty.Programa);
-            this.setState({isFavorite: false});
+            this.setState({
+                isFavorite: false,
+                display: isRemovable ? 'none' : 'block',
+            });
         } else {
             localStorage.setItem(faculty.Programa, JSON.stringify(faculty));
             this.setState({isFavorite: true});
@@ -25,9 +28,9 @@ class FacultyPanel extends Component {
     };
 
     render() {
-        const {faculty, onArrowClick, detailsVisible} = this.props;
+        const {faculty, onArrowClick, detailsVisible, isRemovable} = this.props;
         return(
-            <div id="facultyItem">
+            <div id="facultyItem" style={{display: this.state.display}}>
                 <div className="row search-faculty" style={{backgroundColor: '#fff'}}>
                     <div className="col-md-2 col-xs-3 col-sm-1">
                         <img
@@ -57,7 +60,7 @@ class FacultyPanel extends Component {
 
                     <div className={"faculty-buttons"}>
                         <FabButton
-                            onClick={() => {this.onFavoriteClick(faculty)}}
+                            onClick={() => {this.onFavoriteClick(faculty, isRemovable)}}
                             color={"#21C8FF"}
                             size={10}
                             Icon={this.isFavorite(faculty.Programa) ? "favorite" : "favorite_border"}
