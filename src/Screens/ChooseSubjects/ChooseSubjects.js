@@ -4,6 +4,7 @@ import Header from "./Header/Header";
 import SubjectForm from "./SubjectForm/SubjectForm";
 import MainPanel from "./MainPanel";
 import ResultPanel from "./Results/ResultPanel";
+import DownloadAppModal from "../../components/modal/DownloadAppModal/DownloadAppModal";
 
 class ChooseSubjects extends Component {
     state = {
@@ -115,6 +116,8 @@ class ChooseSubjects extends Component {
                     }
                 </MainPanel>
                 {/* modals */}
+                <DownloadAppModal/>
+
                 <ErrorModal
                     visible={this.state.error}
                     onClose={this.hideError}

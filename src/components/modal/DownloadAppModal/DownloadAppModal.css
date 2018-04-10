@@ -1,0 +1,23 @@
+:local(.container) {
+    position: fixed;
+    padding-left: 0px;
+    padding-right: 0px !important;
+    padding-bottom: 30px;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(0, 183, 243, 0.8);
+    text-align: center;
+    width: 101%;
+    flex-direction: row !important;
+    flex: 1;
+}
+
+@media (max-width: 768px) {
+    :local(.container) {
+        padding-bottom: 0px;
+    }
+    .storeButtons {
+        margin: 40px;
+    }
+}
