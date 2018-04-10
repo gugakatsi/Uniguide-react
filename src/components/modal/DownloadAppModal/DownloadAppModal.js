@@ -33,14 +33,17 @@ class DownloadAppModal extends  Component {
             return(
                 <div className={`${styles.container}`}>
                     <button
-                        onClick={this.onClose}
                         style={{
-                            backgroundColor: 'transparent',
                             position: 'absolute',
                             top: 5,
                             right: 20,
-                            borderWidth: 0
+                            zIndex: 1,
+                            backgroundColor: 'transparent',
+                            borderWidth: 0,
                         }}
+                        type={"button"}
+                        onClick={this.onClose}
+                        onTouchStart={this.onClose}
                     >
                         <i
                             className="material-icons google-icon"
