@@ -116,8 +116,6 @@ class ChooseSubjects extends Component {
                     }
                 </MainPanel>
                 {/* modals */}
-                <DownloadAppModal/>
-
                 <ErrorModal
                     visible={this.state.error}
                     onClose={this.hideError}
